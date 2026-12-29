@@ -86,8 +86,6 @@ stateDiagram-v2
 
 The receiver waits for the start bit, moves to its middle, then samples one data bit every 16 ticks, LSB first. Sampling mid-bit tolerates small baud rate differences between the two ends.
 
-> **TODO:** confirm the state transitions and parameters against `RX_fsm`.
-
 ### Baud rate generator (`baudrate`)
 | Port | Direction | Meaning |
 |---|---|---|
@@ -96,8 +94,6 @@ The receiver waits for the start bit, moves to its middle, then samples one data
 | `tick` | out | Oversampling tick shared by TX and RX |
 
 A counter divides `clk` to produce a one-clock `tick` at 16 times the baud rate. The divisor is about `CLK_FREQ / (16 × BAUD_RATE)`.
-
-> **TODO:** confirm the divisor, parameter names and what the counter does while `en` is low.
 
 ### FIFO (`fifo`)
 The same module is used twice, as `tx_fifo` and `rx_fifo`. It is 8 bits wide and 8 entries deep.
@@ -113,8 +109,6 @@ The same module is used twice, as `tx_fifo` and `rx_fifo`. It is 8 bits wide and
 | `underflow` | out | Flags a read while empty |
 
 Bytes leave in the order they arrive. A write is taken on the rising edge that samples `wr_en` high, and `empty` drops after that edge.
-
-> **TODO:** confirm the timing of `data_out`, `overflow` and `underflow`, and simultaneous read and write behavior.
 
 ## 2. Verification strategy
 
@@ -173,8 +167,6 @@ The testbench also includes a random sequence, `tx_start` sent during a frame, a
 
 The driver sends a one-clock `tx_start` pulse, then generates `s_tick` until `tx_done_tick`. The top module must not drive `s_tick`.
 
-> **TODO:** this testbench description uses `tx_done_tick`, but the top-level schematic shows `tx_rd` on `TX_fsm`. Confirm the port name and timing.
-
 ### Compile order
 1. `TX_fsm.v`, `TX_if.sv`
 2. `TX_config.sv`, `TX_seqitem.sv`
@@ -186,6 +178,41 @@ The driver sends a one-clock `tx_start` pulse, then generates `s_tick` until `tx
 > **TODO:** add the top module name and your simulator commands.
 
 The top module must put the interface in the config database under the key `TX_VIF` and run `TX_test`.
+
+## 4. Block-level testbench: RX
+
+Other blocks follow the same approach.
+
+| File | Role |
+|---|---|
+| `RX_test.sv` | Gets the virtual interface, builds the env, runs the sequences |
+| `RX_env.sv` | Creates and connects the agent, scoreboard and coverage |
+| `RX_config.sv` | Holds the virtual interface and `is_active` |
+| `RX_agent.sv` | Contains the sequencer, driver and monitor |
+| `RX_sequencer.sv` | Passes items from sequences to the driver |
+| `RX_driver.sv` | Drives reset, `rx_din` and `s_tick` |
+| `RX_monitor.sv` | Samples the interface on each falling clock edge |
+| `RX_scoreboard.sv` | Reference model that checks `rx` and `rx_done_tick` |
+| `RX_coverage.sv` | Covergroup on the interface signals |
+| `RX_seqitem.sv` | Transaction fields |
+| `RX_sequence.sv` | Reset and frame sequences |
+
+### Test flow
+1. `RX_reset_sequence` resets the DUT.
+2. `RX_frame_sequence` sends `55, 00, FF, 55, AA, 01, 0F, F0` (hex).
+3. The test waits 20 clocks and ends.
+
+The testbench also includes a random sequence, sent during a frame, and reset during a frame. The scoreboard queues every byte and compares it with the accepted bytes.
+
+### Compile order
+1. `RX_fsm.v`, `RX_if.sv`
+2. `RX_config.sv`, `RX_seqitem.sv`
+3. `RX_sequence.sv`, `RX_sequencer.sv`, `RX_driver.sv`, `RX_monitor.sv`
+4. `RX_agent.sv`, `RX_scoreboard.sv`, `RX_coverage.sv`
+5. `RX_env.sv`, `RX_test.sv`
+6. Top module
+
+The top module must put the interface in the config database under the key `RX_VIF` and run `RX_test`.
 
 ## 4. Wrapper testbench
 

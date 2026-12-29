@@ -1,0 +1,15 @@
+# Compile of TX_agent.sv failed with 39 errors.
+# Compile of TX_config.sv failed with 4 errors.
+# Compile of TX_coverage.sv failed with 11 errors.
+# Compile of TX_driver.sv failed with 11 errors.
+# Compile of TX_env.sv failed with 60 errors.
+# Compile of TX_fsm.v was successful.
+# Compile of TX_if.sv was successful.
+# Compile of TX_monitor.sv failed with 11 errors.
+# Compile of TX_scoreboard.sv failed with 11 errors.
+# Compile of TX_seqitem.sv failed with 4 errors.
+# Compile of TX_sequence.sv failed with 11 errors.
+# Compile of TX_sequencer.sv failed with 11 errors.
+# Compile of TX_test.sv failed with 74 errors.
+# Compile of TX_top.sv failed with 81 errors.
+# 14 compiles, 12 failed with 328 errors.

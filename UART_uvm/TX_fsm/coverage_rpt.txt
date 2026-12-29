@@ -1,0 +1,2069 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /TX_top/dut
+=== Design Unit: work.TX_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        23        23         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_fsm.v
+------------------------------------IF Branch------------------------------------
+    22                                     15053     Count coming in to IF
+    22              1                          2             if(!rst_n) begin
+    29              1                      15051             else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    47                                     15052     Count coming in to CASE
+    48              1                         93                 IDLE: begin
+    57              1                       1518                 START: begin
+    70              1                      11944                 DATA: begin
+    85              1                       1496                 STOP: begin
+    96              1                          1                 default: state_next = IDLE;   
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    50                                        93     Count coming in to IF
+    50              1                         46                     if(tx_start) begin
+                                              47     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                      1518     Count coming in to IF
+    59              1                        736                     if(s_tick) begin
+                                             782     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    60                                       736     Count coming in to IF
+    60              1                         46                         if(s_reg == 15) begin
+    65              1                        690                         else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                     11944     Count coming in to IF
+    72              1                       5888                     if(s_tick) begin
+                                            6056     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                      5888     Count coming in to IF
+    73              1                        368                         if(s_reg == 15) begin
+    81              1                       5520                         else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    76                                       368     Count coming in to IF
+    76              1                         46                             if(nbits_reg == (DBITS-1))
+    78              1                        322                             else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                      1496     Count coming in to IF
+    87              1                        736                     if(s_tick) begin 
+                                             760     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    88                                       736     Count coming in to IF
+    88              1                         46                         if(s_reg == (SB_TICK-1)) begin
+    92              1                        690                         else 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         4         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /TX_top/dut --
+
+  File TX_fsm.v
+----------------Focused Condition View-------------------
+Line       60 Item    1  (s_reg == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (s_reg == 15)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (s_reg == 15)_0       -                             
+  Row   2:          1  (s_reg == 15)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  (s_reg == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (s_reg == 15)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (s_reg == 15)_0       -                             
+  Row   2:          1  (s_reg == 15)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       76 Item    1  (nbits_reg == (8 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+              Input Term   Covered  Reason for no coverage   Hint
+             -----------  --------  -----------------------  --------------
+  (nbits_reg == (8 - 1))         Y
+
+     Rows:       Hits  FEC Target                Non-masking condition(s)      
+ ---------  ---------  --------------------      -------------------------     
+  Row   1:          1  (nbits_reg == (8 - 1))_0  -                             
+  Row   2:          1  (nbits_reg == (8 - 1))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       88 Item    1  (s_reg == (16 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+           Input Term   Covered  Reason for no coverage   Hint
+          -----------  --------  -----------------------  --------------
+  (s_reg == (16 - 1))         Y
+
+     Rows:       Hits  FEC Target             Non-masking condition(s)      
+ ---------  ---------  --------------------   -------------------------     
+  Row   1:          1  (s_reg == (16 - 1))_0  -                             
+  Row   2:          1  (s_reg == (16 - 1))_1  -                             
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       4         4         0   100.00%
+    FSM Transitions                  6         4         2    66.66%
+
+================================FSM Details================================
+
+FSM Coverage for instance /TX_top/dut --
+
+FSM_ID: state_reg
+    Current State Object : state_reg
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  48                IDLE                   0
+  57               START                   1
+  70                DATA                   2
+  85                STOP                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                  95          
+                   START                1518          
+                    DATA               11944          
+                    STOP                1496          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  54                   0                  46          IDLE -> START                 
+  63                   1                  46          START -> DATA                 
+  77                   3                  46          DATA -> STOP                  
+  90                   5                  46          STOP -> IDLE                  
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  23                   2          START -> IDLE       
+  23                   4          DATA -> IDLE        
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   4         4         0   100.00%
+        FSM Transitions              6         4         2    66.66%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      40        40         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_fsm.v
+    1                                                module TX_fsm #(parameter DBITS = 8, SB_TICK = 16)(
+    2                                                    input clk,
+    3                                                    input rst_n,
+    4                                                    input s_tick,
+    5                                                    input [DBITS-1:0] tx_din,
+    6                                                    input tx_start,
+    7                                                    output reg tx_done_tick,
+    8                                                    output reg tx_rd,
+    9                                                    output tx
+    10                                               );
+    11                                                   
+    12                                                   localparam IDLE = 0, START = 1,
+    13                                                              DATA = 2, STOP = 3;
+    14                                               
+    15                                                   reg [1:0] state_reg, state_next;
+    16                                                   reg [3:0] s_reg, s_next;
+    17                                                   reg [2:0] nbits_reg, nbits_next;
+    18                                                   reg [7:0] b_reg, b_next;
+    19                                                   reg tx_reg, tx_next;
+    20                                               
+    21              1                      15053         always @(posedge clk or negedge rst_n) begin
+    22                                                       if(!rst_n) begin
+    23              1                          2                 state_reg <= IDLE;
+    24              1                          2                 s_reg <= 0;
+    25              1                          2                 nbits_reg <= 0;
+    26              1                          2                 b_reg <= 0;
+    27              1                          2                 tx_reg <= 1'b1;
+    28                                                       end 
+    29                                                       else begin
+    30              1                      15051                 state_reg <= state_next;
+    31              1                      15051                 s_reg <= s_next;
+    32              1                      15051                 nbits_reg <= nbits_next;
+    33              1                      15051                 b_reg <= b_next;
+    34              1                      15051                 tx_reg <= tx_next;
+    35                                                       end
+    36                                                   end
+    37                                               
+    38              1                      15052         always @(*) begin
+    39              1                      15052             state_next = state_reg;
+    40              1                      15052             s_next = s_reg;
+    41              1                      15052             nbits_next = nbits_reg;
+    42              1                      15052             b_next = b_reg;
+    43              1                      15052             tx_next = tx_reg;
+    44              1                      15052             tx_done_tick = 1'b0;
+    45              1                      15052             tx_rd = 1'b0;
+    46                                               
+    47                                                       case(state_reg)
+    48                                                           IDLE: begin
+    49              1                         93                     tx_next = 1'b1;
+    50                                                               if(tx_start) begin
+    51              1                         46                         s_next = 0; 
+    52              1                         46                         tx_rd = 1'b1;
+    53              1                         46                         b_next = tx_din;   
+    54              1                         46                         state_next = START;
+    55                                                               end
+    56                                                           end
+    57                                                           START: begin
+    58              1                       1518                     tx_next = 1'b0;
+    59                                                               if(s_tick) begin
+    60                                                                   if(s_reg == 15) begin
+    61              1                         46                             s_next = 0;
+    62              1                         46                             nbits_next = 0;
+    63              1                         46                             state_next = DATA;    
+    64                                                                   end 
+    65                                                                   else begin
+    66              1                        690                             s_next = s_reg + 1'b1;    
+    67                                                                   end
+    68                                                               end
+    69                                                           end
+    70                                                           DATA: begin
+    71              1                      11944                     tx_next = b_reg[0];
+    72                                                               if(s_tick) begin
+    73                                                                   if(s_reg == 15) begin
+    74              1                        368                             s_next = 0;
+    75              1                        368                             b_next = {1'b0,b_reg[DBITS-1:1]};
+    76                                                                       if(nbits_reg == (DBITS-1))
+    77              1                         46                                 state_next = STOP;
+    78                                                                       else
+    79              1                        322                                 nbits_next = nbits_reg + 1'b1;         
+    80                                                                   end 
+    81                                                                   else
+    82              1                       5520                             s_next = s_reg + 1'b1;
+    83                                                               end
+    84                                                           end
+    85                                                           STOP: begin
+    86              1                       1496                     tx_next = 1'b1;   
+    87                                                               if(s_tick) begin 
+    88                                                                   if(s_reg == (SB_TICK-1)) begin
+    89              1                         46                             tx_done_tick = 1'b1;
+    90              1                         46                             state_next = IDLE;    
+    91                                                                   end
+    92                                                                   else 
+    93              1                        690                             s_next = s_reg + 1'b1;    
+    94                                                               end
+    95                                                           end
+    96              1                          1                 default: state_next = IDLE;   
+
+
+=================================================================================
+=== Instance: /TX_top
+=== Design Unit: work.TX_top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_top.sv
+    1                                                module TX_top ();
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import TX_test_pkg::*;
+    5                                                
+    6                                                    bit clk;
+    7                                                
+    8                                                    initial begin
+    9               1                          1             forever #10 clk = ~clk; // the clk = 50MHZ so the period = 20ns
+    9               2                     235758     
+    9               3                     235757     
+    10                                                   end
+    11                                                   
+    12                                                   TX_if TX_vif(clk);
+    13                                               
+    14                                                   TX_fsm #(.DBITS(TX_vif.DBITS), .SB_TICK(TX_vif.S_TICK))
+    15                                                   dut(
+    16                                                       TX_vif.clk,
+    17                                                       TX_vif.rst_n,
+    18                                                       TX_vif.s_tick,
+    19                                                       TX_vif.tx_din,
+    20                                                       TX_vif.tx_start,
+    21                                                       TX_vif.tx_done_tick,
+    22                                                       TX_vif.tx_rd,
+    23                                                       TX_vif.tx
+    24                                                   );
+    25                                                   // localparam integer TICK_DIV = 16;
+    26                                               
+    27                                                   // initial begin
+    28                                                   //     TX_vif.s_tick = 1'b0;
+    29                                                   //     forever begin
+    30                                                   //         repeat (TICK_DIV) @(posedge clk);
+    31                                                   //         TX_vif.s_tick = 1'b1;
+    32                                                   //         @(posedge clk);
+    33                                                   //         TX_vif.s_tick = 1'b0;
+    34                                                   //     end
+    35                                                   // end
+    36                                                   
+    37                                                   initial begin
+    38              1                          1             uvm_config_db#(virtual TX_if)::set(null,"uvm_test_top","TX_VIF",TX_vif);
+    39              1                          1             run_test("TX_test");
+
+
+=================================================================================
+=== Instance: /TX_seqitem_pkg
+=== Design Unit: work.TX_seqitem_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         2         8    20.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_seqitem_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_seqitem.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(TX_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                         47     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(TX_seqitem)
+                                              47     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(TX_seqitem)
+    6               4                    ***0***             `uvm_object_utils(TX_seqitem)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                         47     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(TX_seqitem)
+                                              47     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(TX_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /TX_seqitem_pkg --
+
+  File TX_seqitem.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      13         4         9    30.76%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_seqitem_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_seqitem.sv
+    1                                                package TX_seqitem_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                
+    5                                                    class TX_seqitem extends uvm_sequence_item;
+    6               1                    ***0***             `uvm_object_utils(TX_seqitem)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                         47     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                         47     
+    6              10                    ***0***     
+    7                                                
+    8                                                        // signals 
+    9                                                        rand logic rst_n;
+    10                                                       logic s_tick;
+    11                                                       rand logic [7:0] tx_din;
+    12                                                       rand logic tx_start;
+    13                                                       logic tx_done_tick;
+    14                                                       logic tx_rd;
+    15                                                       logic tx;
+    16                                               
+    17                                                       function new(string name = "TX_seqitem");
+    18              1                     117974                 super.new(name);
+    19                                                       endfunction //new()
+    20                                               
+    21                                                       function string convert2string();
+    22              1                    ***0***                 return $sformatf("%s: rst_n = 0b%0b, s_tick = 0b%0b, tx_din = 0b%0b, tx_start = 0b%0b,\n
+    23                                                                           tx_done_tick = 0b%0b, tx_rd = 0b%0b,tx = 0b%0b",super.convert2string(),
+    24                                                                           rst_n, s_tick, tx_din, tx_start, tx_done_tick, tx_rd, tx);
+    25                                                       endfunction
+    26                                               
+    27                                                       function string convert2string_stimulus();
+    28              1                     117925                 return $sformatf("rst_n = 0b%0b, s_tick = 0b%0b, tx_din = 0b%0b, tx_start = 0b%0b",
+
+
+=================================================================================
+=== Instance: /TX_sequence_pkg
+=== Design Unit: work.TX_sequence_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        42         9        33    21.42%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_sequence_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_sequence.sv
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               1                    ***0***             `uvm_object_utils(TX_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               2                    ***0***             `uvm_object_utils(TX_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               3                    ***0***             `uvm_object_utils(TX_reset_sequence)
+    7               4                    ***0***             `uvm_object_utils(TX_reset_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               5                    ***0***             `uvm_object_utils(TX_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               6                    ***0***             `uvm_object_utils(TX_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    18                                         1     Count coming in to IF
+    18              1                    ***0***                     if(!seqitem.randomize() with{rst_n == 1'b0;})
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    19                                   ***0***     Count coming in to IF
+    19              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                   ***0***     Count coming in to IF
+    25              1                    ***0***             `uvm_object_utils(TX_frame_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                         1     Count coming in to IF
+    25              2                    ***0***             `uvm_object_utils(TX_frame_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                   ***0***     Count coming in to IF
+    25              3                    ***0***             `uvm_object_utils(TX_frame_sequence)
+    25              4                    ***0***             `uvm_object_utils(TX_frame_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                         1     Count coming in to IF
+    25              5                    ***0***             `uvm_object_utils(TX_frame_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                   ***0***     Count coming in to IF
+    25              6                    ***0***             `uvm_object_utils(TX_frame_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                        12     Count coming in to IF
+    39              1                    ***0***                     if(!seqitem.randomize() with{rst_n == 1'b1; tx_din == local::patterns[i];})
+                                              12     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    40                                   ***0***     Count coming in to IF
+    40              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                   ***0***     Count coming in to IF
+    48              1                    ***0***             `uvm_object_utils(TX_random_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                         1     Count coming in to IF
+    48              2                    ***0***             `uvm_object_utils(TX_random_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                   ***0***     Count coming in to IF
+    48              3                    ***0***             `uvm_object_utils(TX_random_sequence)
+    48              4                    ***0***             `uvm_object_utils(TX_random_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                         1     Count coming in to IF
+    48              5                    ***0***             `uvm_object_utils(TX_random_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                   ***0***     Count coming in to IF
+    48              6                    ***0***             `uvm_object_utils(TX_random_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                        34     Count coming in to IF
+    64              1                    ***0***                     if(!seqitem.randomize() with{rst_n == 1'b1;})
+                                              34     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                   ***0***     Count coming in to IF
+    65              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         0         6     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /TX_sequence_pkg --
+
+  File TX_sequence.sv
+----------------Focused Condition View-------------------
+Line       7 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       7 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       25 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       25 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       48 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       48 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      48        21        27    43.75%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_sequence_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_sequence.sv
+    1                                                package TX_sequence_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    class TX_reset_sequence extends uvm_sequence#(TX_seqitem);
+    7               1                    ***0***             `uvm_object_utils(TX_reset_sequence)
+    7               2                    ***0***     
+    7               3                    ***0***     
+    7               4                    ***0***     
+    7               5                    ***0***     
+    7               6                          1     
+    7               7                    ***0***     
+    7               8                    ***0***     
+    7               9                          1     
+    7              10                    ***0***     
+    8                                                
+    9                                                        TX_seqitem seqitem;
+    10                                               
+    11                                                       function new(string name = "TX_reset_sequence");
+    12              1                          1                 super.new(name);
+    13                                                       endfunction //new()
+    14                                               
+    15                                                       task body;
+    16              1                          1                 seqitem = TX_seqitem::type_id::create("seqitem");
+    17              1                          1                     start_item(seqitem);
+    18                                                               if(!seqitem.randomize() with{rst_n == 1'b0;})
+    19              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+    20              1                          1                     finish_item(seqitem);
+    21                                                       endtask
+    22                                                   endclass
+    23                                               
+    24                                                   class TX_frame_sequence extends uvm_sequence#(TX_seqitem);
+    25              1                    ***0***             `uvm_object_utils(TX_frame_sequence)
+    25              2                    ***0***     
+    25              3                    ***0***     
+    25              4                    ***0***     
+    25              5                    ***0***     
+    25              6                          1     
+    25              7                    ***0***     
+    25              8                    ***0***     
+    25              9                          1     
+    25             10                    ***0***     
+    26                                               
+    27                                                       TX_seqitem seqitem;
+    28                                               
+    29                                                       function new(string name = "TX_frame_sequence");
+    30              1                          1                 super.new(name);
+    31                                                       endfunction //new()
+    32                                               
+    33              1                          1             bit [7:0] patterns[] = '{ 8'h55, 8'h00, 8'hFF, 8'h55, 8'hAA, 8'h01, 8'h02, 8'h7F, 8'h0F, 8'hF0, 8'h81, 8'hFE};
+    34                                               
+    35                                                       task body;
+    36              1                         13                 foreach(patterns[i]) begin
+    37              1                         12                     seqitem = TX_seqitem::type_id::create("seqitem");
+    38              1                         12                     start_item(seqitem);
+    39                                                               if(!seqitem.randomize() with{rst_n == 1'b1; tx_din == local::patterns[i];})
+    40              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+    41              1                         12                     finish_item(seqitem);
+    42                                                           end
+    43                                                       endtask
+    44                                                       
+    45                                                   endclass //className extends superClass
+    46                                               
+    47                                                   class TX_random_sequence extends uvm_sequence#(TX_seqitem);
+    48              1                    ***0***             `uvm_object_utils(TX_random_sequence)
+    48              2                    ***0***     
+    48              3                    ***0***     
+    48              4                    ***0***     
+    48              5                    ***0***     
+    48              6                          1     
+    48              7                    ***0***     
+    48              8                    ***0***     
+    48              9                          1     
+    48             10                    ***0***     
+    49                                               
+    50                                                       TX_seqitem seqitem;
+    51                                               
+    52                                                       function new(string name = "TX_random_sequence");
+    53              1                          1                 super.new(name);
+    54                                                       endfunction //new()
+    55                                               
+    56                                                       rand int unsigned num_frames;
+    57                                               
+    58                                                       constraint frame_cst{num_frames inside{[20:50]};}
+    59                                               
+    60                                                       task body;
+    61              1                         34                 repeat(num_frames) begin
+    62              1                         34                     seqitem = TX_seqitem::type_id::create("seqitem");
+    63              1                         34                     start_item(seqitem);
+    64                                                               if(!seqitem.randomize() with{rst_n == 1'b1;})
+    65              1                    ***0***                         `uvm_fatal(get_type_name(),"randomize failed")
+    66              1                         34                     finish_item(seqitem);
+
+
+=================================================================================
+=== Instance: /TX_config_pkg
+=== Design Unit: work.TX_config_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         0        10     0.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_config_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_config.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(TX_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(TX_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(TX_config)
+    6               4                    ***0***             `uvm_object_utils(TX_config)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(TX_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(TX_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /TX_config_pkg --
+
+  File TX_config.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:    ***0***  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11         1        10     9.09%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_config_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_config.sv
+    1                                                package TX_config_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                
+    5                                                    class TX_config extends uvm_object;
+    6               1                    ***0***             `uvm_object_utils(TX_config)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                    ***0***     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                    ***0***     
+    6              10                    ***0***     
+    7                                                        
+    8                                                        virtual TX_if TX_vif;
+    9                                                        uvm_active_passive_enum is_active;
+    10                                               
+    11                                                       function new(string name = "TX_config");
+    12              1                          1                 super.new(name);
+
+
+=================================================================================
+=== Instance: /TX_sequencer_pkg
+=== Design Unit: work.TX_sequencer_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         2         2    50.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_sequencer_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_sequencer.sv
+    1                                                package TX_sequencer_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    class TX_sequencer extends uvm_sequencer#(TX_seqitem);
+    7               1                    ***0***             `uvm_component_utils(TX_sequencer)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        function new(string name = "TX_sequencer", uvm_component parent = null);
+    10              1                          1                 super.new(name,parent);
+
+
+=================================================================================
+=== Instance: /TX_monitor_pkg
+=== Design Unit: work.TX_monitor_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_monitor_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_monitor.sv
+------------------------------------IF Branch------------------------------------
+    35                                    117878     Count coming in to IF
+    35              1                     117878                     `uvm_info(get_type_name(),mon_seqitem.convert2string_stimulus(),UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      19        17         2    89.47%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_monitor_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_monitor.sv
+    1                                                package TX_monitor_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"  
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    class TX_monitor extends uvm_monitor;
+    7               1                    ***0***             `uvm_component_utils(TX_monitor)
+    7               2                    ***0***     
+    7               3                     235758     
+    8                                                
+    9                                                        TX_seqitem mon_seqitem;
+    10                                                       virtual TX_if mon_txif;
+    11                                                       uvm_analysis_port #(TX_seqitem) mon_ap;
+    12                                                       
+    13                                                       function new(string name = "TX_monitor", uvm_component parent = null);
+    14              1                          1                 super.new(name,parent);
+    15                                                       endfunction //new()
+    16                                               
+    17                                                       function void build_phase(uvm_phase phase);
+    18              1                          1                 super.build_phase(phase);
+    19              1                          1                 mon_ap = new("mon_ap", this);
+    20                                                       endfunction
+    21                                                       
+    22                                                       task run_phase(uvm_phase phase);
+    23              1                          1                 super.run_phase(phase);
+    24              1                          1                 forever begin
+    25              1                     117879                     mon_seqitem = TX_seqitem::type_id::create("mon_seqitem");
+    26              1                     117879                     @(negedge mon_txif.clk);
+    27              1                     117878                     mon_seqitem.rst_n = mon_txif.rst_n;
+    28              1                     117878                     mon_seqitem.s_tick = mon_txif.s_tick;
+    29              1                     117878                     mon_seqitem.tx_din = mon_txif.tx_din;
+    30              1                     117878                     mon_seqitem.tx_start = mon_txif.tx_start;
+    31              1                     117878                     mon_seqitem.tx_done_tick = mon_txif.tx_done_tick;
+    32              1                     117878                     mon_seqitem.tx_rd = mon_txif.tx_rd;
+    33              1                     117878                     mon_seqitem.tx = mon_txif.tx;
+    34              1                     117878                     mon_ap.write(mon_seqitem);
+    35              1                     117878                     `uvm_info(get_type_name(),mon_seqitem.convert2string_stimulus(),UVM_MEDIUM)
+
+
+=================================================================================
+=== Instance: /TX_driver_pkg
+=== Design Unit: work.TX_driver_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        12         7         5    58.33%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_driver_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_driver.sv
+------------------------------------IF Branch------------------------------------
+    35                                        46     Count coming in to IF
+    35              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 1 started"),UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                        46     Count coming in to IF
+    42              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 1 finished"),UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                        46     Count coming in to IF
+    47              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 2 started"),UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    53                                        46     Count coming in to IF
+    53              1                         46                         `uvm_info(get_type_name(), "Thread 2 finished", UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                        47     Count coming in to IF
+    68              1                          1                      if(!drv_seqitem.rst_n) drive_reset();
+    70              1                         46                     else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                        47     Count coming in to IF
+    74              1                         47                     `uvm_info(get_type_name(),drv_seqitem.convert2string_stimulus(),UVM_MEDIUM)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        39         2    95.12%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_driver_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_driver.sv
+    1                                                package TX_driver_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"  
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    class TX_driver extends uvm_driver#(TX_seqitem);
+    7               1                    ***0***             `uvm_component_utils(TX_driver)
+    7               2                    ***0***     
+    7               3                        464     
+    8                                                
+    9                                                        TX_seqitem drv_seqitem;
+    10                                                       virtual TX_if drv_txif;
+    11                                               
+    12              1                          1             int unsigned ticks_per_bit = 16;
+    13                                               
+    14                                                       task gen_ticks(int unsigned n);
+    15              1                     110400                 repeat(n-1) @(posedge drv_txif.clk);
+    15              2                     110400     
+    16              1                       7360                 drv_txif.s_tick <= 1'b1;
+    17              1                       7360                 @(posedge drv_txif.clk);
+    18              1                       7360                 drv_txif.s_tick <= 1'b0;
+    19                                                       endtask
+    20                                               
+    21                                                       task drive_reset();
+    22              1                          1                 drv_txif.rst_n <= 1'b0;
+    23              1                          1                 drv_txif.tx_start <= 1'b0;
+    24              1                          1                 drv_txif.s_tick <= 1'b0;
+    25              1                          5                 repeat (5) @(posedge drv_txif.clk);
+    25              2                          5     
+    26              1                          1                 drv_txif.rst_n <= 1'b1;
+    27              1                          2                 repeat (2) @(posedge drv_txif.clk);
+    27              2                          2     
+    28                                                       endtask
+    29                                               
+    30                                                       task drive_frame(bit [7:0] data);
+    31                                                           event start_done;  
+    32                                               
+    33                                                           fork 
+    34                                                               begin : start_proc
+    35              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 1 started"),UVM_MEDIUM)
+    36              1                         46                         @(posedge drv_txif.clk);
+    37              1                         46                         drv_txif.tx_start <= 1'b1;
+    38              1                         46                         drv_txif.tx_din <= data;
+    39              1                         46                         @(posedge drv_txif.clk); 
+    40              1                         46                         drv_txif.tx_start <= 1'b0;  
+    41              1                         46                         -> start_done;  
+    42              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 1 finished"),UVM_MEDIUM)
+    43                                                               end
+    44                                               
+    45                                                               begin : tick_proc 
+    46              1                         46                         wait(start_done.triggered);
+    47              1                         46                         `uvm_info(get_type_name(),$sformatf("Thread 2 started"),UVM_MEDIUM)
+    48                                                                   fork
+    49              1                       7360                             repeat(160) gen_ticks(ticks_per_bit);
+    49              2                       7360     
+    50                                                                   join_none
+    51              1                         46                         @(posedge drv_txif.clk iff drv_txif.tx_done_tick);  // frame finished
+    52              1                         46                         disable fork;                         // stop gen_ticks
+    53              1                         46                         `uvm_info(get_type_name(), "Thread 2 finished", UVM_MEDIUM)
+    54                                                               end
+    55                                                           join
+    56              1                         46                 drv_txif.s_tick <= 1'b0;
+    57                                                       endtask
+    58                                               
+    59                                                       function new(string name = "TX_driver", uvm_component parent = null);
+    60              1                          1                 super.new(name,parent);
+    61                                                       endfunction //new()
+    62                                               
+    63                                                       task run_phase(uvm_phase phase);
+    64                                               
+    65              1                          1                 forever begin
+    66              1                         48                     drv_seqitem = TX_seqitem::type_id::create("drv_seqitem");
+    67              1                         48                     seq_item_port.get_next_item(drv_seqitem);
+    68              1                          1                      if(!drv_seqitem.rst_n) drive_reset();
+    69                                               
+    70                                                               else begin
+    71              1                         46                         drive_frame(drv_seqitem.tx_din);
+    72                                                               end
+    73              1                         47                     seq_item_port.item_done();
+    74              1                         47                     `uvm_info(get_type_name(),drv_seqitem.convert2string_stimulus(),UVM_MEDIUM)
+
+
+=================================================================================
+=== Instance: /TX_agent_pkg
+=== Design Unit: work.TX_agent_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        12         4         8    33.33%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_agent_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_agent.sv
+------------------------------------IF Branch------------------------------------
+    27                                         1     Count coming in to IF
+    27              1                    ***0***                 if(!uvm_config_db#(TX_config)::get(this,"*","TX_CFG",tx_cfg))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    28                                   ***0***     Count coming in to IF
+    28              1                    ***0***                     `uvm_fatal("TX_agent--> build phase","Unable to get configuration object");
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                         1     Count coming in to IF
+    30              1                          1                 if (get_is_active() == UVM_ACTIVE) begin
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    41                                         1     Count coming in to IF
+    41              1                          1                 if (get_is_active() == UVM_ACTIVE) begin
+    46              1                    ***0***                 else 
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    44                                         1     Count coming in to IF
+    44              1                          1                     `uvm_info(get_name(), "This is Active agent", UVM_LOW); 
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                   ***0***     Count coming in to IF
+    47              1                    ***0***                     `uvm_info(get_name(), "This is Passive agent", UVM_LOW);
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      17        13         4    76.47%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_agent_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_agent.sv
+    1                                                package TX_agent_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"  
+    4                                                import TX_driver_pkg::*;
+    5                                                import TX_monitor_pkg::*;
+    6                                                import TX_sequencer_pkg::*;
+    7                                                import TX_config_pkg::*;
+    8                                                import TX_seqitem_pkg::*;
+    9                                                
+    10                                                   class TX_agent extends uvm_agent;
+    11              1                    ***0***             `uvm_component_utils(TX_agent)
+    11              2                    ***0***     
+    11              3                          2     
+    12                                               
+    13                                                       TX_config tx_cfg;
+    14                                                       TX_driver tx_drv;
+    15                                                       TX_monitor tx_mon;
+    16                                                       TX_sequencer tx_sqr;
+    17                                                       uvm_analysis_port #(TX_seqitem) agt_ap;
+    18                                               
+    19                                                       function new(string name = "TX_agent", uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21                                                       endfunction //new()
+    22                                               
+    23                                                       function void build_phase(uvm_phase phase);
+    24              1                          1                 super.build_phase(phase);
+    25                                               
+    26                                                           // get the configuration
+    27                                                           if(!uvm_config_db#(TX_config)::get(this,"*","TX_CFG",tx_cfg))
+    28              1                    ***0***                     `uvm_fatal("TX_agent--> build phase","Unable to get configuration object");
+    29                                               
+    30                                                           if (get_is_active() == UVM_ACTIVE) begin
+    31              1                          1                     tx_sqr = TX_sequencer::type_id::create("tx_sqr",this);
+    32              1                          1                     tx_drv = TX_driver::type_id::create("tx_drv",this);
+    33                                                           end
+    34                                                           
+    35              1                          1                 tx_mon = TX_monitor::type_id::create("tx_mon",this);
+    36              1                          1                 agt_ap = new("agt_ap", this);
+    37                                                       endfunction
+    38                                               
+    39                                                       function void connect_phase(uvm_phase phase);
+    40              1                          1                 super.connect_phase(phase);
+    41                                                           if (get_is_active() == UVM_ACTIVE) begin
+    42              1                          1                     tx_drv.drv_txif = tx_cfg.TX_vif;
+    43              1                          1                     tx_drv.seq_item_port.connect(tx_sqr.seq_item_export);
+    44              1                          1                     `uvm_info(get_name(), "This is Active agent", UVM_LOW); 
+    45                                                           end
+    46                                                           else 
+    47              1                    ***0***                     `uvm_info(get_name(), "This is Passive agent", UVM_LOW);
+    48                                                               
+    49              1                          1                 tx_mon.mon_txif = tx_cfg.TX_vif;
+    50              1                          1                 tx_mon.mon_ap.connect(agt_ap);
+
+
+=================================================================================
+=== Instance: /TX_scoreboard_pkg
+=== Design Unit: work.TX_scoreboard_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        35        28         7    80.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_scoreboard_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_scoreboard.sv
+------------------------------------IF Branch------------------------------------
+    76                                    117878     Count coming in to IF
+    76              1                          4                 if (!item.rst_n) begin
+                                          117874     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    93                                    117874     Count coming in to CASE
+    94              1                        114                     IDLE: begin
+    104             1                      11776                     START: begin
+    116             1                      94208                     DATA: begin
+    136             1                      11776                     STOP: begin
+                                         ***0***     All False Count
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    96                                       114     Count coming in to IF
+    96              1                         46                         if (item.tx_start) begin
+                                              68     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    106                                    11776     Count coming in to IF
+    106             1                        736                         if (item.s_tick) begin
+                                           11040     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    107                                      736     Count coming in to IF
+    107             1                         46                             if (s_reg == 15) begin
+    112             1                        690                             else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    118                                    94208     Count coming in to IF
+    118             1                       5888                         if (item.s_tick) begin
+                                           88320     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    119                                     5888     Count coming in to IF
+    119             1                        368                             if(s_reg == 7) 
+                                            5520     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    122                                     5888     Count coming in to IF
+    122             1                        368                             if (s_reg == 15) begin
+    132             1                       5520                             else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    125                                      368     Count coming in to IF
+    125             1                         46                                 if (nbit_reg == 7) begin
+    129             1                        322                                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    138                                    11776     Count coming in to IF
+    138             1                        736                         if (item.s_tick) begin
+                                           11040     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    139                                      736     Count coming in to IF
+    139             1                         46                             if (s_reg == SB_TICK-1) begin
+    143             1                        690                             else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    151                                   117878     Count coming in to IF
+    151             1                    ***0***                 if (tx_donetick_ref !== item.tx_done_tick || tx_ref !== item.tx || tx_rd_ref !== item.tx_rd) begin
+    158             1                     117878                 else
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    152                                  ***0***     Count coming in to IF
+    152             1                    ***0***                     `uvm_error("TX_SB", $sformatf(
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    164                                        1     Count coming in to IF
+    164             1                          1                 `uvm_info("TX_SB", $sformatf("Bytes received: %p", queue_data_in), UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                        1     Count coming in to IF
+    165             1                          1                 `uvm_info("TX_SB", $sformatf("Bytes sent: %p", queue_data_out), UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    166                                        1     Count coming in to IF
+    166             1                          1                 `uvm_info("TX_SB", $sformatf("Correct Count = %0d, Error Count = %0d",
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       8         5         3    62.50%
+
+================================Condition Details================================
+
+Condition Coverage for instance /TX_scoreboard_pkg --
+
+  File TX_scoreboard.sv
+----------------Focused Condition View-------------------
+Line       107 Item    1  (this.s_reg == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (this.s_reg == 15)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (this.s_reg == 15)_0  -                             
+  Row   2:          1  (this.s_reg == 15)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       119 Item    1  (this.s_reg == 7)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+  (this.s_reg == 7)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (this.s_reg == 7)_0   -                             
+  Row   2:          1  (this.s_reg == 7)_1   -                             
+
+----------------Focused Condition View-------------------
+Line       122 Item    1  (this.s_reg == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (this.s_reg == 15)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (this.s_reg == 15)_0  -                             
+  Row   2:          1  (this.s_reg == 15)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       125 Item    1  (this.nbit_reg == 7)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (this.nbit_reg == 7)         Y
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (this.nbit_reg == 7)_0  -                             
+  Row   2:          1  (this.nbit_reg == 7)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       139 Item    1  (this.s_reg == (16 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  (this.s_reg == (16 - 1))         Y
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:          1  (this.s_reg == (16 - 1))_0  -                             
+  Row   2:          1  (this.s_reg == (16 - 1))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       151 Item    1  ((this.tx_donetick_ref !== item.tx_done_tick) || (this.tx_ref !== item.tx) || (this.tx_rd_ref !== item.tx_rd))
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+                                    Input Term   Covered  Reason for no coverage   Hint
+                                   -----------  --------  -----------------------  --------------
+  (this.tx_donetick_ref !== item.tx_done_tick)         N  '_1' not hit             Hit '_1'
+                     (this.tx_ref !== item.tx)         N  '_1' not hit             Hit '_1'
+               (this.tx_rd_ref !== item.tx_rd)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target                                      Non-masking condition(s)      
+ ---------  ---------  --------------------                            -------------------------     
+  Row   1:          1  (this.tx_donetick_ref !== item.tx_done_tick)_0  ~((this.tx_ref !== item.tx) || (this.tx_rd_ref !== item.tx_rd))
+  Row   2:    ***0***  (this.tx_donetick_ref !== item.tx_done_tick)_1  -                             
+  Row   3:          1  (this.tx_ref !== item.tx)_0                     (~(this.tx_donetick_ref !== item.tx_done_tick) && ~(this.tx_rd_ref !== item.tx_rd))
+  Row   4:    ***0***  (this.tx_ref !== item.tx)_1                     ~(this.tx_donetick_ref !== item.tx_done_tick)
+  Row   5:          1  (this.tx_rd_ref !== item.tx_rd)_0               (~(this.tx_donetick_ref !== item.tx_done_tick) && ~(this.tx_ref !== item.tx))
+  Row   6:    ***0***  (this.tx_rd_ref !== item.tx_rd)_1               (~(this.tx_donetick_ref !== item.tx_done_tick) && ~(this.tx_ref !== item.tx))
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      66        62         4    93.93%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_scoreboard_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_scoreboard.sv
+    1                                                package TX_scoreboard_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    // Expects one snapshot per rising edge (sampled at posedge clk):
+    7                                                    // inputs = values the DUT samples at this edge, outputs = values from before this edge.
+    8                                                    class TX_scoreboard extends uvm_scoreboard;
+    9               1                    ***0***             `uvm_component_utils(TX_scoreboard)
+    9               2                    ***0***     
+    9               3                          2     
+    10                                               
+    11                                                       TX_seqitem sb_seqitem;
+    12                                                       uvm_analysis_export   #(TX_seqitem) sb_export;
+    13                                                       uvm_tlm_analysis_fifo #(TX_seqitem) sb_fifo;
+    14                                               
+    15                                                       localparam int SB_TICK = 16;
+    16                                               
+    17                                                       typedef enum {IDLE, START, DATA, STOP} state_e;
+    18                                                       state_e      state_reg;
+    19                                                       int unsigned nbit_reg;
+    20                                                       int unsigned s_reg;
+    21                                                       bit [7:0]    b_reg;
+    22                                               
+    23                                                       bit tx_donetick_ref;      // expected tx_done_tick at this edge
+    24                                                       bit tx_rd_ref;      // expected tx_done_tick at this edge
+    25                                                       bit tx_ref;               // expected tx at this edge
+    26                                                       bit tx_next_ref;          // level tx takes after this edge (tx is registered)
+    27                                               
+    28                                                       // model position before the update, for error messages
+    29                                                       state_e      state_dbg;
+    30                                                       int unsigned s_dbg, nbit_dbg;
+    31                                               
+    32                                                       bit [7:0] queue_data_in[$];  // bytes accepted by the DUT
+    33                                                       bit [7:0] queue_data_out[$];  // bytes accepted by the DUT
+    34                                                       bit [7:0] tx_shift;  // bytes sent by the DUT
+    35                                                       int error_count, correct_count;
+    36                                               
+    37                                                       function new(string name = "TX_scoreboard", uvm_component parent = null);
+    38              1                          1                 super.new(name, parent);
+    39              1                          1                 reset_model();
+    40              1                          1                 error_count   = 0;
+    41              1                          1                 correct_count = 0;
+    42                                                       endfunction
+    43                                               
+    44                                                       function void build_phase(uvm_phase phase);
+    45              1                          1                 super.build_phase(phase);
+    46              1                          1                 sb_export = new("sb_export", this);
+    47              1                          1                 sb_fifo   = new("sb_fifo", this);
+    48                                                       endfunction
+    49                                               
+    50                                                       function void connect_phase(uvm_phase phase);
+    51              1                          1                 super.connect_phase(phase);
+    52              1                          1                 sb_export.connect(sb_fifo.analysis_export);
+    53                                                       endfunction
+    54                                               
+    55                                                       task run_phase(uvm_phase phase);
+    56              1                          1                 super.run_phase(phase);
+    57              1                          1                 forever begin
+    58              1                     117879                     sb_fifo.get(sb_seqitem);
+    59              1                     117878                     ref_model(sb_seqitem);
+    60              1                     117878                     compare(sb_seqitem);
+    61                                                           end
+    62                                                       endtask
+    63                                               
+    64                                                       function void reset_model();
+    65              1                          5                 state_reg       = IDLE;
+    66              1                          5                 nbit_reg        = 0;
+    67              1                          5                 s_reg           = 0;
+    68              1                          5                 b_reg           = 0;
+    69              1                          5                 tx_ref          = 1'b1;
+    70              1                          5                 tx_next_ref     = 1'b1;
+    71              1                          5                 tx_donetick_ref = 1'b0;
+    72              1                          5                 tx_rd_ref = 1'b0;
+    73                                                       endfunction
+    74                                               
+    75                                                       task ref_model(TX_seqitem item);
+    76                                                           if (!item.rst_n) begin
+    77              1                          4                     reset_model();
+    78              1                          4                     state_dbg = IDLE;
+    79              1                          4                     s_dbg     = 0;
+    80              1                          4                     nbit_dbg  = 0;
+    81              1                          4                     return;
+    82                                                           end
+    83                                               
+    84              1                     117874                 state_dbg = state_reg;
+    85              1                     117874                 s_dbg     = s_reg;
+    86              1                     117874                 nbit_dbg  = nbit_reg;
+    87                                               
+    88                                                           // tx is a register: at this edge it shows the level computed in the previous cycle
+    89              1                     117874                 tx_ref          = tx_next_ref;
+    90              1                     117874                 tx_donetick_ref = 1'b0;
+    91              1                     117874                 tx_rd_ref = 1'b0;
+    92                                               
+    93                                                           case (state_reg)
+    94                                                               IDLE: begin
+    95              1                        114                         tx_next_ref = 1'b1;
+    96                                                                   if (item.tx_start) begin
+    97              1                         46                             state_reg = START;
+    98              1                         46                             tx_rd_ref = 1'b1;
+    99              1                         46                             s_reg     = 0;
+    100             1                         46                             b_reg     = item.tx_din;
+    101             1                         46                             queue_data_in.push_back(item.tx_din);
+    102                                                                  end
+    103                                                              end
+    104                                                              START: begin
+    105             1                      11776                         tx_next_ref = 1'b0;
+    106                                                                  if (item.s_tick) begin
+    107                                                                      if (s_reg == 15) begin
+    108             1                         46                                 s_reg     = 0;
+    109             1                         46                                 nbit_reg  = 0;
+    110             1                         46                                 state_reg = DATA;
+    111                                                                      end
+    112                                                                      else
+    113             1                        690                                 s_reg++;
+    114                                                                  end
+    115                                                              end
+    116                                                              DATA: begin
+    117             1                      94208                         tx_next_ref = b_reg[0];
+    118                                                                  if (item.s_tick) begin
+    119                                                                      if(s_reg == 7) 
+    120             1                        368                                 tx_shift = {item.tx, tx_shift[7:1]};
+    121                                                                          
+    122                                                                      if (s_reg == 15) begin
+    123             1                        368                                 s_reg = 0;
+    124             1                        368                                 b_reg = {1'b0, b_reg[7:1]};
+    125                                                                          if (nbit_reg == 7) begin
+    126             1                         46                                     state_reg = STOP;
+    127             1                         46                                     queue_data_out.push_back(tx_shift);
+    128                                                                          end
+    129                                                                          else
+    130             1                        322                                     nbit_reg++;
+    131                                                                      end
+    132                                                                      else
+    133             1                       5520                                 s_reg++;
+    134                                                                  end
+    135                                                              end
+    136                                                              STOP: begin
+    137             1                      11776                         tx_next_ref = 1'b1;
+    138                                                                  if (item.s_tick) begin
+    139                                                                      if (s_reg == SB_TICK-1) begin
+    140             1                         46                                 tx_donetick_ref = 1'b1;
+    141             1                         46                                 state_reg       = IDLE;
+    142                                                                      end
+    143                                                                      else
+    144             1                        690                                 s_reg++;
+    145                                                                  end
+    146                                                              end
+    147                                                          endcase
+    148                                                      endtask
+    149                                              
+    150                                                      task compare(TX_seqitem item);
+    151                                                          if (tx_donetick_ref !== item.tx_done_tick || tx_ref !== item.tx || tx_rd_ref !== item.tx_rd) begin
+    152             1                    ***0***                     `uvm_error("TX_SB", $sformatf(
+    153                                                                  "tx: exp=%0b act=%0b | tx_done_tick: exp=%0b act=%0b | model %s, s_reg=%0d, nbit=%0d",
+    154                                                                  tx_ref, item.tx, tx_donetick_ref, item.tx_done_tick,
+    155                                                                  state_dbg.name(), s_dbg, nbit_dbg))
+    156             1                    ***0***                     error_count++;
+    157                                                          end
+    158                                                          else
+    159             1                     117878                     correct_count++;
+    160                                                      endtask
+    161                                              
+    162                                                      function void report_phase(uvm_phase phase);
+    163             1                          1                 super.report_phase(phase);
+    164             1                          1                 `uvm_info("TX_SB", $sformatf("Bytes received: %p", queue_data_in), UVM_LOW)
+    165             1                          1                 `uvm_info("TX_SB", $sformatf("Bytes sent: %p", queue_data_out), UVM_LOW)
+    166             1                          1                 `uvm_info("TX_SB", $sformatf("Correct Count = %0d, Error Count = %0d",
+
+
+=================================================================================
+=== Instance: /TX_coverage_pkg
+=== Design Unit: work.TX_coverage_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    96.87%
+        Coverpoints/Crosses          4        na        na        na
+            Covergroup Bins         13        12         1    92.30%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /TX_coverage_pkg/TX_coverage/TX_cvg              96.87%        100          -    Uncovered            
+    covered/total bins:                                    12         13          -                      
+    missing/total bins:                                     1         13          -                      
+    % Hit:                                             92.30%        100          -                      
+    Coverpoint cp_data                                 87.50%        100          -    Uncovered            
+        covered/total bins:                                 7          8          -                      
+        missing/total bins:                                 1          8          -                      
+        % Hit:                                         87.50%        100          -                      
+        bin all_zero                                     2562          1          -    Covered              
+        bin all_one                                      2562          1          -    Covered              
+        bin alt_55                                       5124          1          -    Covered              
+        bin alt_AA                                       2562          1          -    Covered              
+        bin only_lsb                                     2562          1          -    Covered              
+        bin only_msb                                        0          1          -    ZERO                 
+        bin low_range                                   56364          1          -    Covered              
+        bin high_range                                  53821          1          -    Covered              
+    Coverpoint cp_tx_start                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                    117832          1          -    Covered              
+        bin auto[1]                                        46          1          -    Covered              
+    Coverpoint cp_tx                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                     59904          1          -    Covered              
+        bin auto[1]                                     57974          1          -    Covered              
+    Coverpoint cp_done                                100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin seen                                           46          1          -    Covered              
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        12         2    85.71%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_coverage_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_coverage.sv
+    1                                                package TX_coverage_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import TX_seqitem_pkg::*;
+    5                                                
+    6                                                    class TX_coverage extends uvm_component;
+    7               1                    ***0***             `uvm_component_utils(TX_coverage)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        TX_seqitem cov_seqitem;
+    10                                                       uvm_analysis_export #(TX_seqitem) cov_export;
+    11                                                       uvm_tlm_analysis_fifo #(TX_seqitem) cov_fifo;
+    12                                               
+    13                                                       // covergroup 
+    14                                                       covergroup TX_cvg;
+    15                                               
+    16                                                           cp_data: coverpoint cov_seqitem.tx_din {
+    17                                                               bins all_zero   = {8'h00};
+    18                                                               bins all_one    = {8'hFF};
+    19                                                               bins alt_55     = {8'h55};
+    20                                                               bins alt_AA     = {8'hAA};
+    21                                                               bins only_lsb   = {8'h01};
+    22                                                               bins only_msb   = {8'h80};
+    23                                                               bins low_range  = {[8'h02:8'h7F]};
+    24                                                               bins high_range = {[8'h81:8'hFE]};
+    25                                                           }
+    26                                               
+    27                                                           cp_tx_start:  coverpoint cov_seqitem.tx_start;
+    28                                                           cp_tx:  coverpoint cov_seqitem.tx;
+    29                                                           
+    30                                                           cp_done: coverpoint cov_seqitem.tx_done_tick { bins seen = {1}; }
+    31                                                               
+    32                                                       endgroup
+    33                                               
+    34                                                       function new(string name = "TX_coverage", uvm_component parent = null);
+    35              1                          1                 super.new(name,parent);
+    36              1                          1                 TX_cvg = new();
+    37                                                       endfunction //new()
+    38                                               
+    39                                                       function void build_phase(uvm_phase phase);
+    40              1                          1                 super.build_phase(phase);
+    41              1                          1                 cov_export = new("cov_export",this);
+    42              1                          1                 cov_fifo = new("cov_fifo",this);
+    43                                                       endfunction
+    44                                               
+    45                                                       function void connect_phase(uvm_phase phase);
+    46              1                          1                 super.connect_phase(phase);
+    47              1                          1                 cov_export.connect(cov_fifo.analysis_export);
+    48                                                       endfunction
+    49                                               
+    50                                                       task run_phase(uvm_phase phase);
+    51              1                          1                 super.run_phase(phase);
+    52              1                          1                 forever begin
+    53              1                     117879                     cov_fifo.get(cov_seqitem);
+    54              1                     117878                     TX_cvg.sample();
+
+
+=================================================================================
+=== Instance: /TX_env_pkg
+=== Design Unit: work.TX_env_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      12        10         2    83.33%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_env_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_env.sv
+    1                                                package TX_env_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"  
+    4                                                import TX_coverage_pkg::*;
+    5                                                import TX_scoreboard_pkg::*;
+    6                                                import TX_agent_pkg::*;
+    7                                                
+    8                                                    class TX_env extends uvm_env;
+    9               1                    ***0***             `uvm_component_utils(TX_env)
+    9               2                    ***0***     
+    9               3                          2     
+    10                                               
+    11                                                       TX_coverage tx_cov;
+    12                                                       TX_scoreboard tx_sb;
+    13                                                       TX_agent tx_agt;
+    14                                               
+    15                                                       function new(string name = "TX_env", uvm_component parent = null);
+    16              1                          1                 super.new(name,parent);
+    17                                                       endfunction //new()
+    18                                               
+    19                                                       function void build_phase(uvm_phase phase);
+    20              1                          1                 super.build_phase(phase);
+    21                                                           
+    22              1                          1                 tx_cov = TX_coverage::type_id::create("tx_cov",this);
+    23              1                          1                 tx_sb = TX_scoreboard::type_id::create("tx_sb",this);
+    24              1                          1                 tx_agt = TX_agent::type_id::create("tx_agt",this);
+    25                                               
+    26              1                          1                 set_config_int("tx_agt","is_active",UVM_ACTIVE);
+    27                                                       endfunction
+    28                                               
+    29                                                       function void connect_phase(uvm_phase phase);
+    30              1                          1                 super.connect_phase(phase);
+    31                                                           
+    32              1                          1                 tx_agt.agt_ap.connect(tx_cov.cov_export);
+    33              1                          1                 tx_agt.agt_ap.connect(tx_sb.sb_export);
+
+
+=================================================================================
+=== Instance: /TX_test_pkg
+=== Design Unit: work.TX_test_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16         6        10    37.50%
+
+================================Branch Details================================
+
+Branch Coverage for instance /TX_test_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_test.sv
+------------------------------------IF Branch------------------------------------
+    32                                         1     Count coming in to IF
+    32              1                    ***0***                 if(!uvm_config_db#(virtual TX_if)::get(this,"","TX_VIF",tx_cfg.TX_vif))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    33                                   ***0***     Count coming in to IF
+    33              1                    ***0***                     `uvm_fatal("TX_test--> build phase","Unable to get the virtual interface from configuration");
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    44                                         1     Count coming in to IF
+    44              1                          1                 `uvm_info("TX_test--> run phase","Reset Asserted",UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                         1     Count coming in to IF
+    46              1                          1                 `uvm_info("TX_test--> run phase","Reset Dasserted",UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                         1     Count coming in to IF
+    48              1                          1                 `uvm_info("TX_test--> run phase","Frame Data",UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    51                                         1     Count coming in to IF
+    51              1                          1                 `uvm_info("TX_test--> run phase","Random Frame Data",UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    52                                         1     Count coming in to IF
+    52              1                    ***0***                 if (!tx_rdm.randomize()) `uvm_fatal("RX_test", "randomize failed")
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    52                                   ***0***     Count coming in to IF
+    52              2                    ***0***                 if (!tx_rdm.randomize()) `uvm_fatal("RX_test", "randomize failed")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      26        22         4    84.61%
+
+================================Statement Details================================
+
+Statement Coverage for instance /TX_test_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File TX_test.sv
+    1                                                package TX_test_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"  
+    4                                                import TX_env_pkg::*;
+    5                                                import TX_sequence_pkg::*;
+    6                                                import TX_config_pkg::*;
+    7                                                
+    8                                                    class TX_test extends uvm_test;
+    9               1                    ***0***             `uvm_component_utils(TX_test)
+    9               2                    ***0***     
+    9               3                          4     
+    10                                               
+    11                                                       TX_env tx_envn;
+    12                                                       TX_config tx_cfg;
+    13                                                       TX_reset_sequence tx_rst;
+    14                                                       TX_frame_sequence tx_frm;
+    15                                                       TX_random_sequence tx_rdm;
+    16                                               
+    17                                                       virtual TX_if tx_vif;
+    18                                               
+    19                                                       function new(string name = "TX_test", uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21                                                       endfunction //new()
+    22                                               
+    23                                                       function void build_phase(uvm_phase phase);
+    24              1                          1                 super.build_phase(phase);
+    25                                                           
+    26              1                          1                 tx_envn = TX_env::type_id::create("tx_envn",this);
+    27              1                          1                 tx_rst = TX_reset_sequence::type_id::create("tx_rst");
+    28              1                          1                 tx_cfg = TX_config::type_id::create("tx_cfg");
+    29              1                          1                 tx_frm = TX_frame_sequence::type_id::create("tx_frm");
+    30              1                          1                 tx_rdm = TX_random_sequence::type_id::create("tx_rdm");
+    31                                               
+    32                                                           if(!uvm_config_db#(virtual TX_if)::get(this,"","TX_VIF",tx_cfg.TX_vif))
+    33              1                    ***0***                     `uvm_fatal("TX_test--> build phase","Unable to get the virtual interface from configuration");
+    34                                               
+    35              1                          1                 tx_vif = tx_cfg.TX_vif;
+    36              1                          1                 uvm_config_db#(TX_config)::set(this,"*","TX_CFG",tx_cfg);
+    37                                                       endfunction
+    38                                               
+    39                                                       task run_phase(uvm_phase phase);
+    40              1                          1                 super.run_phase(phase);
+    41                                                           
+    42              1                          1                 phase.raise_objection(this);
+    43                                               
+    44              1                          1                 `uvm_info("TX_test--> run phase","Reset Asserted",UVM_LOW)
+    45              1                          1                 tx_rst.start(tx_envn.tx_agt.tx_sqr);
+    46              1                          1                 `uvm_info("TX_test--> run phase","Reset Dasserted",UVM_LOW)
+    47                                               
+    48              1                          1                 `uvm_info("TX_test--> run phase","Frame Data",UVM_LOW)
+    49              1                          1                 tx_frm.start(tx_envn.tx_agt.tx_sqr);
+    50                                               
+    51              1                          1                 `uvm_info("TX_test--> run phase","Random Frame Data",UVM_LOW)
+    52              1                    ***0***                 if (!tx_rdm.randomize()) `uvm_fatal("RX_test", "randomize failed")
+    53              1                          1                 tx_rdm.start(tx_envn.tx_agt.tx_sqr);
+    54                                               
+    55              1                         20                 repeat (20) @(posedge tx_cfg.TX_vif.clk);
+    55              2                         20     
+    56              1                          1                 phase.drop_objection(this);
+
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /TX_coverage_pkg/TX_coverage/TX_cvg              96.87%        100          -    Uncovered            
+    covered/total bins:                                    12         13          -                      
+    missing/total bins:                                     1         13          -                      
+    % Hit:                                             92.30%        100          -                      
+    Coverpoint cp_data                                 87.50%        100          -    Uncovered            
+        covered/total bins:                                 7          8          -                      
+        missing/total bins:                                 1          8          -                      
+        % Hit:                                         87.50%        100          -                      
+        bin all_zero                                     2562          1          -    Covered              
+        bin all_one                                      2562          1          -    Covered              
+        bin alt_55                                       5124          1          -    Covered              
+        bin alt_AA                                       2562          1          -    Covered              
+        bin only_lsb                                     2562          1          -    Covered              
+        bin only_msb                                        0          1          -    ZERO                 
+        bin low_range                                   56364          1          -    Covered              
+        bin high_range                                  53821          1          -    Covered              
+    Coverpoint cp_tx_start                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                    117832          1          -    Covered              
+        bin auto[1]                                        46          1          -    Covered              
+    Coverpoint cp_tx                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                     59904          1          -    Covered              
+        bin auto[1]                                     57974          1          -    Covered              
+    Coverpoint cp_done                                100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin seen                                           46          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 96.87%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 72.05%
+

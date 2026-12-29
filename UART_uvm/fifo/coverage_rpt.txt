@@ -1,0 +1,2231 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /fifo_top/dut
+=== Design Unit: work.fifo
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/fifo_top/dut/assert__full_detection
+                     fifo.v(118)                        0          1
+/fifo_top/dut/assert__empty_detection
+                     fifo.v(110)                        0          1
+/fifo_top/dut/assert__underflow_detection
+                     fifo.v(102)                        0          1
+/fifo_top/dut/assert__overflow_detection
+                     fifo.v(94)                         0          1
+/fifo_top/dut/assert__reset_bahvior
+                     fifo.v(86)                         0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        19        19         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /fifo_top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo.v
+------------------------------------IF Branch------------------------------------
+    25                                     10319     Count coming in to IF
+    25              1                        613             if(!rst_n) begin
+    28              1                       5555             end else if(wr_en && count < FIFO_DEPTH) begin
+    31              1                       4151             end else begin
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    32                                      4151     Count coming in to IF
+    32              1                       2195                 if(wr_en & full)
+    34              1                       1956                 else 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    41                                      8952     Count coming in to IF
+    41              1                        607             if(!rst_n) begin
+    45              1                       3787             end else if(rd_en && count != 0) begin
+    48              1                       4558             end else begin
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    49                                      4558     Count coming in to IF
+    49              1                        187                 if(rd_en & empty)
+    51              1                       4371                 else 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                      8909     Count coming in to IF
+    58              1                        607             if(!rst_n) begin
+    60              1                       8302             end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    61                                      8302     Count coming in to IF
+    61              1                       3288                 if(({wr_en,rd_en} == 2'b10) && !full) begin
+    63              1                        790                 end else if({wr_en,rd_en} == 2'b01 && !empty) begin
+    65              1                       2507                 end else if({wr_en,rd_en} == 2'b11) begin
+                                            1717     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                      2507     Count coming in to IF
+    66              1                        162                     if(empty)
+    68              1                        892                     else if(full)
+    70              1                       1453                     else
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      16        14         2    87.50%
+
+================================Condition Details================================
+
+Condition Coverage for instance /fifo_top/dut --
+
+  File fifo.v
+----------------Focused Condition View-------------------
+Line       28 Item    1  (wr_en && (count < 8))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+        wr_en         Y
+  (count < 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  wr_en_0               -                             
+  Row   2:          1  wr_en_1               (count < 8)                   
+  Row   3:          1  (count < 8)_0         wr_en                         
+  Row   4:          1  (count < 8)_1         wr_en                         
+
+----------------Focused Condition View-------------------
+Line       32 Item    1  (wr_en & full)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       wr_en         Y
+        full         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  wr_en_0               full                          
+  Row   2:          1  wr_en_1               full                          
+  Row   3:    ***0***  full_0                wr_en                         
+  Row   4:          1  full_1                wr_en                         
+
+----------------Focused Condition View-------------------
+Line       45 Item    1  (rd_en && (count != 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+         rd_en         Y
+  (count != 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rd_en_0               -                             
+  Row   2:          1  rd_en_1               (count != 0)                  
+  Row   3:          1  (count != 0)_0        rd_en                         
+  Row   4:          1  (count != 0)_1        rd_en                         
+
+----------------Focused Condition View-------------------
+Line       49 Item    1  (rd_en & empty)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       rd_en         Y
+       empty         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rd_en_0               empty                         
+  Row   2:          1  rd_en_1               empty                         
+  Row   3:    ***0***  empty_0               rd_en                         
+  Row   4:          1  empty_1               rd_en                         
+
+----------------Focused Condition View-------------------
+Line       61 Item    1  ((~rd_en && wr_en) && ~full)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       rd_en         Y
+       wr_en         Y
+        full         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rd_en_0               (~full && wr_en)              
+  Row   2:          1  rd_en_1               -                             
+  Row   3:          1  wr_en_0               ~rd_en                        
+  Row   4:          1  wr_en_1               (~full && ~rd_en)             
+  Row   5:          1  full_0                (~rd_en && wr_en)             
+  Row   6:          1  full_1                (~rd_en && wr_en)             
+
+----------------Focused Condition View-------------------
+Line       63 Item    1  ((rd_en && ~wr_en) && ~empty)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       rd_en         Y
+       wr_en         Y
+       empty         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rd_en_0               -                             
+  Row   2:          1  rd_en_1               (~empty && ~wr_en)            
+  Row   3:          1  wr_en_0               (~empty && rd_en)             
+  Row   4:          1  wr_en_1               rd_en                         
+  Row   5:          1  empty_0               (rd_en && ~wr_en)             
+  Row   6:          1  empty_1               (rd_en && ~wr_en)             
+
+----------------Focused Condition View-------------------
+Line       65 Item    1  (rd_en & wr_en)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       rd_en         Y
+       wr_en         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rd_en_0               wr_en                         
+  Row   2:          1  rd_en_1               wr_en                         
+  Row   3:          1  wr_en_0               rd_en                         
+  Row   4:          1  wr_en_1               rd_en                         
+
+
+
+Directive Coverage:
+    Directives                       5         5         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/fifo_top/dut/cover__full_detection      fifo   Verilog  SVA  fifo.v(119)     2701 Covered   
+/fifo_top/dut/cover__empty_detection     fifo   Verilog  SVA  fifo.v(111)      444 Covered   
+/fifo_top/dut/cover__underflow_detection fifo   Verilog  SVA  fifo.v(103)      183 Covered   
+/fifo_top/dut/cover__overflow_detection  fifo   Verilog  SVA  fifo.v(95)      2142 Covered   
+/fifo_top/dut/cover__reset_bahvior       fifo   Verilog  SVA  fifo.v(87)       311 Covered   
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /fifo_top/dut --
+
+  File fifo.v
+----------------Focused Expression View-----------------
+Line       77 Item    1  (count == 8)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (count == 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == 8)_0        -                             
+  Row   2:          1  (count == 8)_1        -                             
+
+----------------Focused Expression View-----------------
+Line       78 Item    1  (count == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (count == 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == 0)_0        -                             
+  Row   2:          1  (count == 0)_1        -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      24        24         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /fifo_top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo.v
+    1                                                module fifo
+    2                                                    #(parameter FIFO_WIDTH = 8, parameter FIFO_DEPTH = 8)(
+    3                                                    input clk, 
+    4                                                    input rst_n,
+    5                                                    input wr_en, 
+    6                                                    input rd_en,
+    7                                                    input [FIFO_WIDTH-1:0] data_in,
+    8                                                    output full,
+    9                                                    output empty,
+    10                                                   output reg overflow, 
+    11                                                   output reg underflow,
+    12                                                   output reg [FIFO_WIDTH-1:0] data_out
+    13                                               );
+    14                                                   
+    15                                                   localparam max_fifo_addr = $clog2(FIFO_DEPTH);
+    16                                               
+    17                                                   reg [max_fifo_addr-1:0] rd_ptr, wr_ptr;
+    18                                                   
+    19                                                   reg [max_fifo_addr:0] count;
+    20                                                   
+    21                                                   reg [FIFO_WIDTH-1:0] fifo_mem [FIFO_DEPTH-1:0];
+    22                                               
+    23                                                   // write
+    24              1                      10319         always @(posedge clk or negedge rst_n) begin
+    25                                                       if(!rst_n) begin
+    26              1                        613                 wr_ptr <= 3'd0;
+    27              1                        613                 overflow <= 1'b0;
+    28                                                       end else if(wr_en && count < FIFO_DEPTH) begin
+    29              1                       5555                     fifo_mem[wr_ptr] <= data_in;
+    30              1                       5555                     wr_ptr <= wr_ptr + 1'b1;
+    31                                                       end else begin
+    32                                                           if(wr_en & full)
+    33              1                       2195                     overflow <= 1'b1;
+    34                                                           else 
+    35              1                       1956                     overflow <= 1'b0;
+    36                                                       end
+    37                                                   end
+    38                                               
+    39                                                   // read
+    40              1                       8952         always @(posedge clk or negedge rst_n) begin
+    41                                                       if(!rst_n) begin
+    42              1                        607                 rd_ptr <= 3'd0;
+    43              1                        607                 data_out <= 8'd0;
+    44              1                        607                 underflow <= 1'b0;
+    45                                                       end else if(rd_en && count != 0) begin
+    46              1                       3787                 data_out <= fifo_mem[rd_ptr];
+    47              1                       3787                 rd_ptr <= rd_ptr + 1'b1;  
+    48                                                       end else begin
+    49                                                           if(rd_en & empty)
+    50              1                        187                     underflow <= 1'b1;
+    51                                                           else 
+    52              1                       4371                     underflow <= 1'b0;
+    53                                                       end
+    54                                                   end
+    55                                               
+    56                                                   // count
+    57              1                       8909         always @(posedge clk or negedge rst_n) begin
+    58                                                       if(!rst_n) begin
+    59              1                        607                 count <= 3'd0;
+    60                                                       end else begin
+    61                                                           if(({wr_en,rd_en} == 2'b10) && !full) begin
+    62              1                       3288                     count <= count + 1'b1;
+    63                                                           end else if({wr_en,rd_en} == 2'b01 && !empty) begin
+    64              1                        790                     count <= count - 1'b1;
+    65                                                           end else if({wr_en,rd_en} == 2'b11) begin
+    66                                                               if(empty)
+    67              1                        162                         count <= count + 1'b1;
+    68                                                               else if(full)
+    69              1                        892                         count <= count - 1'b1;
+    70                                                               else
+    71              1                       1453                         count <= count;
+    72                                                           end
+    73                                                       end
+    74                                                   end
+    75                                               
+    76                                                   // combinational output
+    77              1                       5433         assign full = (count == FIFO_DEPTH)? 1'b1: 1'b0;
+    78              1                       5433         assign empty = (count == 0)? 1'b1: 1'b0;
+
+
+=================================================================================
+=== Instance: /fifo_top
+=== Design Unit: work.fifo_top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /fifo_top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_top.sv
+    1                                                module fifo_top();
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_test_pkg::*;
+    5                                                    
+    6                                                    bit clk;
+    7                                                
+    8                                                    initial begin
+    9               1                          1             forever #4 clk = ~clk;
+    9               2                      20035     
+    9               3                      20034     
+    10                                                   end
+    11                                               
+    12                                                   fifo_if fifoif (clk);
+    13                                               
+    14                                                   fifo dut(
+    15                                                       fifoif.clk, 
+    16                                                       fifoif.rst_n,
+    17                                                       fifoif.wr_en, 
+    18                                                       fifoif.rd_en,
+    19                                                       fifoif.data_in,
+    20                                                       fifoif.full,
+    21                                                       fifoif.empty,
+    22                                                       fifoif.overflow, 
+    23                                                       fifoif.underflow,
+    24                                                       fifoif.data_out
+    25                                                   );
+    26                                               
+    27                                                   initial begin
+    28              1                          1             uvm_config_db#(virtual fifo_if)::set(null,"uvm_test_top","FIFO_IF",fifoif);
+    29              1                          1             run_test("FIFO_test"); 
+
+
+=================================================================================
+=== Instance: /FIFO_seqitem_pkg
+=== Design Unit: work.FIFO_seqitem_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         2         8    20.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_seqitem_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_seqitem.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(FIFO_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                      10017     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(FIFO_seqitem)
+                                           10017     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(FIFO_seqitem)
+    6               4                    ***0***             `uvm_object_utils(FIFO_seqitem)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                      10017     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(FIFO_seqitem)
+                                           10017     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(FIFO_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /FIFO_seqitem_pkg --
+
+  File fifo_seqitem.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      13         3        10    23.07%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_seqitem_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_seqitem.sv
+    1                                                package FIFO_seqitem_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                
+    5                                                    class FIFO_seqitem extends uvm_sequence_item;
+    6               1                    ***0***             `uvm_object_utils(FIFO_seqitem)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                      10017     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                      10017     
+    6              10                    ***0***     
+    7                                                
+    8                                                        rand logic rst_n;
+    9                                                        rand logic wr_en;
+    10                                                       rand logic rd_en;
+    11                                                       rand logic [7:0] data_in;
+    12                                                       logic full;
+    13                                                       logic empty;
+    14                                                       logic overflow, underflow;
+    15                                                       logic [7:0] data_out;
+    16                                               
+    17                                                       function new(string name = "FIFO_seqitem");
+    18              1                      20040                 super.new(name);
+    19                                                       endfunction
+    20                                               
+    21                                                       function string convert2string();
+    22              1                    ***0***                 return $sformatf("%s: rst_n = 0b%0b, wr_en = 0b%0b, rd_en = 0b%0b, data_in = %0b,\n
+    23                                                           full = 0b%0b, empty = 0b%0b, overflow = 0b%0b, underflow = 0b%0b, data_out = 0b%0b",
+    24                                                           super.convert2string(),rst_n, wr_en, rd_en, data_in, full, empty, overflow, 
+    25                                                           underflow, data_out);
+    26                                                       endfunction
+    27                                               
+    28                                                       function string convert2string_stimulus();
+    29              1                    ***0***                 return $sformatf("rst_n = 0b%0b, wr_en = 0b%0b, rd_en = 0b%0b, data_in = %0b",
+
+
+=================================================================================
+=== Instance: /FIFO_sequence_pkg
+=== Design Unit: work.FIFO_sequence_pkg
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       3         3         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_sequence_pkg/FIFO_write_sequence/body/#ublk#38615015#39/immed__41
+                     fifo_sequence.sv(41)               0          1
+/FIFO_sequence_pkg/FIFO_read_sequence/body/#ublk#38615015#64/immed__66
+                     fifo_sequence.sv(66)               0          1
+/FIFO_sequence_pkg/FIFO_main_sequence/body/#ublk#38615015#89/immed__91
+                     fifo_sequence.sv(91)               0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        40         8        32    20.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_sequence_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_sequence.sv
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               1                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               2                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               3                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+    7               4                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               5                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               6                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                   ***0***     Count coming in to IF
+    29              1                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                         1     Count coming in to IF
+    29              2                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                   ***0***     Count coming in to IF
+    29              3                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+    29              4                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                         1     Count coming in to IF
+    29              5                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                   ***0***     Count coming in to IF
+    29              6                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                   ***0***     Count coming in to IF
+    54              1                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                         1     Count coming in to IF
+    54              2                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                   ***0***     Count coming in to IF
+    54              3                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+    54              4                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                         1     Count coming in to IF
+    54              5                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                   ***0***     Count coming in to IF
+    54              6                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                   ***0***     Count coming in to IF
+    79              1                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                         1     Count coming in to IF
+    79              2                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                   ***0***     Count coming in to IF
+    79              3                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+    79              4                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                         1     Count coming in to IF
+    79              5                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                   ***0***     Count coming in to IF
+    79              6                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       8         0         8     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /FIFO_sequence_pkg --
+
+  File fifo_sequence.sv
+----------------Focused Condition View-------------------
+Line       7 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       7 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       29 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       29 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       54 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       54 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       79 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      63        31        32    49.20%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_sequence_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_sequence.sv
+    1                                                package FIFO_sequence_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_reset_sequence extends uvm_sequence#(FIFO_seqitem);
+    7               1                    ***0***             `uvm_object_utils(FIFO_reset_sequence)
+    7               2                    ***0***     
+    7               3                    ***0***     
+    7               4                    ***0***     
+    7               5                    ***0***     
+    7               6                          1     
+    7               7                    ***0***     
+    7               8                    ***0***     
+    7               9                          1     
+    7              10                    ***0***     
+    8                                                        
+    9                                                        FIFO_seqitem rst_seqitem;
+    10                                               
+    11                                                       function new(string name = "FIFO_reset_sequence");
+    12              1                          1                 super.new(name);
+    13                                                       endfunction
+    14                                               
+    15                                                       task body;
+    16              1                          1                 rst_seqitem = FIFO_seqitem::type_id::create("rst_seqitem");
+    17              1                          1                 start_item(rst_seqitem);
+    18              1                          1                 rst_seqitem.rst_n = 1'b0;
+    19              1                          1                 rst_seqitem.wr_en = 1'b0;
+    20              1                          1                 rst_seqitem.rd_en = 1'b0;
+    21              1                          1                 rst_seqitem.data_in = 7'b0;
+    22              1                          1                 finish_item(rst_seqitem);
+    23                                                       endtask
+    24                                               
+    25                                                   endclass
+    26                                               
+    27                                               
+    28                                                   class FIFO_write_sequence extends uvm_sequence#(FIFO_seqitem);
+    29              1                    ***0***             `uvm_object_utils(FIFO_write_sequence)
+    29              2                    ***0***     
+    29              3                    ***0***     
+    29              4                    ***0***     
+    29              5                    ***0***     
+    29              6                          1     
+    29              7                    ***0***     
+    29              8                    ***0***     
+    29              9                          1     
+    29             10                    ***0***     
+    30                                               
+    31                                                       FIFO_seqitem write_seqitem;
+    32                                               
+    33                                                       function new(string name = "FIFO_write_sequence");
+    34              1                          1                 super.new(name);
+    35                                                       endfunction
+    36                                               
+    37                                                       task body;
+    38              1                          1                 write_seqitem = FIFO_seqitem::type_id::create("write_seqitem");
+    39              1                          8                 repeat(8) begin
+    40              1                          8                     start_item(write_seqitem);
+    41                                                               assert(write_seqitem.randomize() with {
+    42                                                                   rst_n == 1'b1;
+    43                                                                   wr_en == 1'b1;
+    44                                                                   rd_en == 1'b0;
+    45                                                                   data_in dist {[0:255] := 100};
+    46                                                               });
+    47              1                          8                     finish_item(write_seqitem);
+    48                                                           end
+    49                                                       endtask
+    50                                               
+    51                                                   endclass
+    52                                               
+    53                                                   class FIFO_read_sequence extends uvm_sequence#(FIFO_seqitem);
+    54              1                    ***0***             `uvm_object_utils(FIFO_read_sequence)
+    54              2                    ***0***     
+    54              3                    ***0***     
+    54              4                    ***0***     
+    54              5                    ***0***     
+    54              6                          1     
+    54              7                    ***0***     
+    54              8                    ***0***     
+    54              9                          1     
+    54             10                    ***0***     
+    55                                               
+    56                                                       FIFO_seqitem read_seqitem;
+    57                                               
+    58                                                       function new(string name = "FIFO_read_sequence");
+    59              1                          1                 super.new(name);
+    60                                                       endfunction
+    61                                               
+    62                                                       task body;
+    63              1                          1                 read_seqitem = FIFO_seqitem::type_id::create("read_seqitem");
+    64              1                          8                 repeat(8) begin
+    65              1                          8                     start_item(read_seqitem);
+    66                                                               assert(read_seqitem.randomize() with{
+    67                                                                   rst_n == 1'b1;
+    68                                                                   wr_en == 1'b0;
+    69                                                                   rd_en == 1'b1;
+    70                                                                   data_in dist {[0:255] := 100};
+    71                                                               });
+    72              1                          8                     finish_item(read_seqitem);
+    73                                                           end
+    74                                                       endtask
+    75                                               
+    76                                                   endclass
+    77                                               
+    78                                                   class FIFO_main_sequence extends uvm_sequence#(FIFO_seqitem);
+    79              1                    ***0***             `uvm_object_utils(FIFO_main_sequence)
+    79              2                    ***0***     
+    79              3                    ***0***     
+    79              4                    ***0***     
+    79              5                    ***0***     
+    79              6                          1     
+    79              7                    ***0***     
+    79              8                    ***0***     
+    79              9                          1     
+    79             10                    ***0***     
+    80                                               
+    81                                                       FIFO_seqitem main_seqitem;
+    82                                               
+    83                                                       function new(string name = "FIFO_main_sequence");
+    84              1                          1                 super.new(name);
+    85                                                       endfunction
+    86                                               
+    87                                                       task body;
+    88              1                          1                 main_seqitem = FIFO_seqitem::type_id::create("main_seqitem");
+    89              1                      10000                 repeat(10000) begin
+    90              1                      10000                     start_item(main_seqitem);
+    91                                                               assert(main_seqitem.randomize());
+    92              1                      10000                     finish_item(main_seqitem);
+
+
+=================================================================================
+=== Instance: /FIFO_coverage_pkg
+=== Design Unit: work.FIFO_coverage_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    92.50%
+        Coverpoints/Crosses         10        na        na        na
+            Covergroup Bins         44        38         6    86.36%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /FIFO_coverage_pkg/FIFO_coverage/fifo_cvg        92.50%        100          -    Uncovered            
+    covered/total bins:                                    38         44          -                      
+    missing/total bins:                                     6         44          -                      
+    % Hit:                                             86.36%        100          -                      
+    Coverpoint wr_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2011          1          -    Covered              
+        bin auto[1]                                      8006          1          -    Covered              
+    Coverpoint rd_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      5935          1          -    Covered              
+        bin auto[1]                                      4082          1          -    Covered              
+    Coverpoint overflow_cvg                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      6819          1          -    Covered              
+        bin auto[1]                                      3198          1          -    Covered              
+    Coverpoint full_cvg                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      7231          1          -    Covered              
+        bin auto[1]                                      2786          1          -    Covered              
+    Coverpoint empty_cvg                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      9562          1          -    Covered              
+        bin auto[1]                                       455          1          -    Covered              
+    Coverpoint underflow_cvg                          100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      9715          1          -    Covered              
+        bin auto[1]                                       302          1          -    Covered              
+    Cross overflow_C                                   75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                1297          1          -    Covered              
+            bin <auto[1],auto[0],auto[1]>                1901          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                1953          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 832          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                2855          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1179          1          -    Covered              
+            bin <auto[0],*,auto[1]>                         0          1          2    ZERO                 
+    Cross full_C                                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[0],auto[1]>                2502          1          -    Covered              
+            bin <auto[0],auto[0],auto[1]>                 284          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3250          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 832          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                2254          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                 895          1          -    Covered              
+            bin <*,auto[1],auto[1]>                         0          1          2    ZERO                 
+    Cross empty_C                                     100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                  91          1          -    Covered              
+            bin <auto[0],auto[1],auto[1]>                 114          1          -    Covered              
+            bin <auto[1],auto[0],auto[1]>                 165          1          -    Covered              
+            bin <auto[0],auto[0],auto[1]>                  85          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3159          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 718          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                4591          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1094          1          -    Covered              
+    Cross underflow_C                                  75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                 250          1          -    Covered              
+            bin <auto[0],auto[1],auto[1]>                  52          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3000          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 780          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                4756          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1179          1          -    Covered              
+            bin <*,auto[0],auto[1]>                         0          1          2    ZERO                 
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        12         2    85.71%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_coverage_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_coverage.sv
+    1                                                package FIFO_coverage_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_coverage extends uvm_component;
+    7               1                    ***0***             `uvm_component_utils(FIFO_coverage)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                        
+    9                                                        FIFO_seqitem cv_seq_item;
+    10                                                       uvm_analysis_export #(FIFO_seqitem) cov_export;
+    11                                                       uvm_tlm_analysis_fifo #(FIFO_seqitem) cov_fifo;
+    12                                               
+    13                                                       // covergroup
+    14                                                       covergroup fifo_cvg;
+    15                                                           wr_cvg: coverpoint cv_seq_item.wr_en;
+    16                                                           rd_cvg: coverpoint cv_seq_item.rd_en;
+    17                                                           overflow_cvg : coverpoint cv_seq_item.overflow;
+    18                                                           full_cvg : coverpoint cv_seq_item.full;
+    19                                                           empty_cvg : coverpoint cv_seq_item.empty;
+    20                                                           underflow_cvg : coverpoint cv_seq_item.underflow;  
+    21                                               
+    22                                                           overflow_C: cross wr_cvg, rd_cvg , overflow_cvg;
+    23                                                           full_C: cross wr_cvg, rd_cvg , full_cvg;
+    24                                                           empty_C: cross wr_cvg, rd_cvg , empty_cvg;
+    25                                                           underflow_C: cross wr_cvg, rd_cvg , underflow_cvg;
+    26                                                       endgroup
+    27                                               
+    28                                                       function new(string name = "FIFO_coverage", uvm_component parent = null);
+    29              1                          1                 super.new(name,parent);
+    30              1                          1                 fifo_cvg = new();
+    31                                                       endfunction
+    32                                               
+    33                                                       function void build_phase(uvm_phase phase);
+    34              1                          1                 super.build_phase(phase);
+    35              1                          1                 cov_export = new("cov_export",this);
+    36              1                          1                 cov_fifo = new("cov_fifo",this);
+    37                                                       endfunction
+    38                                               
+    39                                                       function void connect_phase(uvm_phase phase);
+    40              1                          1                 super.connect_phase(phase);
+    41              1                          1                 cov_export.connect(cov_fifo.analysis_export);
+    42                                                       endfunction
+    43                                                       
+    44                                                       task run_phase(uvm_phase phase);
+    45              1                          1                 super.run_phase(phase);
+    46              1                          1                 forever begin
+    47              1                      10018                     cov_fifo.get(cv_seq_item);
+    48              1                      10017                     fifo_cvg.sample();
+
+
+=================================================================================
+=== Instance: /FIFO_scoreboard_pkg
+=== Design Unit: work.FIFO_scoreboard_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        25        20         5    80.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_scoreboard_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_scoreboard.sv
+------------------------------------IF Branch------------------------------------
+    46                                     10017     Count coming in to IF
+    46              1                    ***0***                     if((sb_seq_item.data_out !== dataout_ref) || (sb_seq_item.full !== full_ref) ||
+    51              1                      10017                     end else begin
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    49                                   ***0***     Count coming in to IF
+    49              1                    ***0***                         `uvm_error("Scoreboard--> run_phase","Mismatch between DUT and reference model")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                     10017     Count coming in to IF
+    59              1                        311                 if(!seq_item.rst_n) begin
+    68              1                       9706                 end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      9706     Count coming in to IF
+    69              1                       5555                     if(seq_item.wr_en && count < 8) begin
+    72              1                       4151                     end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                      4151     Count coming in to IF
+    73              1                       2195                         if(seq_item.wr_en & full_ref) begin
+    75              1                       1956                         end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                      9706     Count coming in to IF
+    80              1                       3787                     if(seq_item.rd_en && count != 0) begin
+    83              1                       5919                     end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                      5919     Count coming in to IF
+    84              1                        189                         if(seq_item.rd_en & empty_ref) begin
+    86              1                       5730                         end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                      9706     Count coming in to IF
+    91              1                       3288                     if(({seq_item.wr_en, seq_item.rd_en} == 2'b10) && !full_ref)
+    93              1                        790                     else if (({seq_item.wr_en, seq_item.rd_en} == 2'b01) && !empty_ref)
+    95              1                       3159                     else if ({seq_item.wr_en, seq_item.rd_en} == 2'b11) begin
+                                            2469     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    96                                      3159     Count coming in to IF
+    96              1                        892                         if(full_ref)
+    98              1                        162                         else if(empty_ref)
+    100             1                       2105                         else 
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                        1     Count coming in to IF
+    112             1                          1                 `uvm_info("Scoreboard--> report_phase", $sformatf("Total correct transactions = %0d", correct_count), UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                        1     Count coming in to IF
+    113             1                          1                 `uvm_info("Scoreboard--> report_phase", $sformatf("Total error transactions = %0d", error_count), UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      21        14         7    66.66%
+
+================================Condition Details================================
+
+Condition Coverage for instance /FIFO_scoreboard_pkg --
+
+  File fifo_scoreboard.sv
+----------------Focused Condition View-------------------
+Line       46 Item    1  ((this.sb_seq_item.data_out !== this.dataout_ref) || (this.sb_seq_item.full !== this.full_ref) || (this.sb_seq_item.empty !== this.empty_ref) || (this.sb_seq_item.overflow !== this.overflow_ref) || (this.sb_seq_item.underflow !== this.underflow_ref))
+Condition totals: 0 of 5 input terms covered = 0.00%
+
+                                           Input Term   Covered  Reason for no coverage   Hint
+                                          -----------  --------  -----------------------  --------------
+     (this.sb_seq_item.data_out !== this.dataout_ref)         N  '_1' not hit             Hit '_1'
+            (this.sb_seq_item.full !== this.full_ref)         N  '_1' not hit             Hit '_1'
+          (this.sb_seq_item.empty !== this.empty_ref)         N  '_1' not hit             Hit '_1'
+    (this.sb_seq_item.overflow !== this.overflow_ref)         N  '_1' not hit             Hit '_1'
+  (this.sb_seq_item.underflow !== this.underflow_ref)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target                                             Non-masking condition(s)      
+ ---------  ---------  --------------------                                   -------------------------     
+  Row   1:          1  (this.sb_seq_item.data_out !== this.dataout_ref)_0     ~((this.sb_seq_item.full !== this.full_ref) || ((this.sb_seq_item.empty !== this.empty_ref) || ((this.sb_seq_item.overflow !== this.overflow_ref) || (this.sb_seq_item.underflow !== this.underflow_ref))))
+  Row   2:    ***0***  (this.sb_seq_item.data_out !== this.dataout_ref)_1     -                             
+  Row   3:          1  (this.sb_seq_item.full !== this.full_ref)_0            (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~((this.sb_seq_item.empty !== this.empty_ref) || ((this.sb_seq_item.overflow !== this.overflow_ref) || (this.sb_seq_item.underflow !== this.underflow_ref))))
+  Row   4:    ***0***  (this.sb_seq_item.full !== this.full_ref)_1            ~(this.sb_seq_item.data_out !== this.dataout_ref)
+  Row   5:          1  (this.sb_seq_item.empty !== this.empty_ref)_0          (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref) && ~((this.sb_seq_item.overflow !== this.overflow_ref) || (this.sb_seq_item.underflow !== this.underflow_ref)))
+  Row   6:    ***0***  (this.sb_seq_item.empty !== this.empty_ref)_1          (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref))
+  Row   7:          1  (this.sb_seq_item.overflow !== this.overflow_ref)_0    (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref) && ~(this.sb_seq_item.empty !== this.empty_ref) && ~(this.sb_seq_item.underflow !== this.underflow_ref))
+  Row   8:    ***0***  (this.sb_seq_item.overflow !== this.overflow_ref)_1    (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref) && ~(this.sb_seq_item.empty !== this.empty_ref))
+  Row   9:          1  (this.sb_seq_item.underflow !== this.underflow_ref)_0  (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref) && ~(this.sb_seq_item.empty !== this.empty_ref) && ~(this.sb_seq_item.overflow !== this.overflow_ref))
+ Row   10:    ***0***  (this.sb_seq_item.underflow !== this.underflow_ref)_1  (~(this.sb_seq_item.data_out !== this.dataout_ref) && ~(this.sb_seq_item.full !== this.full_ref) && ~(this.sb_seq_item.empty !== this.empty_ref) && ~(this.sb_seq_item.overflow !== this.overflow_ref))
+
+----------------Focused Condition View-------------------
+Line       69 Item    1  (seq_item.wr_en && (this.count < 8))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+    seq_item.wr_en         Y
+  (this.count < 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.wr_en_0      -                             
+  Row   2:          1  seq_item.wr_en_1      (this.count < 8)              
+  Row   3:          1  (this.count < 8)_0    seq_item.wr_en                
+  Row   4:          1  (this.count < 8)_1    seq_item.wr_en                
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  (seq_item.wr_en & this.full_ref)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  seq_item.wr_en         Y
+   this.full_ref         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.wr_en_0      this.full_ref                 
+  Row   2:          1  seq_item.wr_en_1      this.full_ref                 
+  Row   3:    ***0***  this.full_ref_0       seq_item.wr_en                
+  Row   4:          1  this.full_ref_1       seq_item.wr_en                
+
+----------------Focused Condition View-------------------
+Line       80 Item    1  (seq_item.rd_en && (this.count != 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+     seq_item.rd_en         Y
+  (this.count != 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.rd_en_0      -                             
+  Row   2:          1  seq_item.rd_en_1      (this.count != 0)             
+  Row   3:          1  (this.count != 0)_0   seq_item.rd_en                
+  Row   4:          1  (this.count != 0)_1   seq_item.rd_en                
+
+----------------Focused Condition View-------------------
+Line       84 Item    1  (seq_item.rd_en & this.empty_ref)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  seq_item.rd_en         Y
+  this.empty_ref         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.rd_en_0      this.empty_ref                
+  Row   2:          1  seq_item.rd_en_1      this.empty_ref                
+  Row   3:    ***0***  this.empty_ref_0      seq_item.rd_en                
+  Row   4:          1  this.empty_ref_1      seq_item.rd_en                
+
+----------------Focused Condition View-------------------
+Line       91 Item    1  (~seq_item.rd_en && seq_item.wr_en && ~this.full_ref)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  seq_item.rd_en         Y
+  seq_item.wr_en         Y
+   this.full_ref         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.rd_en_0      (seq_item.wr_en && ~this.full_ref)
+  Row   2:          1  seq_item.rd_en_1      -                             
+  Row   3:          1  seq_item.wr_en_0      ~seq_item.rd_en               
+  Row   4:          1  seq_item.wr_en_1      (~seq_item.rd_en && ~this.full_ref)
+  Row   5:          1  this.full_ref_0       (~seq_item.rd_en && seq_item.wr_en)
+  Row   6:          1  this.full_ref_1       (~seq_item.rd_en && seq_item.wr_en)
+
+----------------Focused Condition View-------------------
+Line       93 Item    1  (seq_item.rd_en && ~seq_item.wr_en && ~this.empty_ref)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  seq_item.rd_en         Y
+  seq_item.wr_en         Y
+  this.empty_ref         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.rd_en_0      -                             
+  Row   2:          1  seq_item.rd_en_1      (~seq_item.wr_en && ~this.empty_ref)
+  Row   3:          1  seq_item.wr_en_0      (seq_item.rd_en && ~this.empty_ref)
+  Row   4:          1  seq_item.wr_en_1      seq_item.rd_en                
+  Row   5:          1  this.empty_ref_0      (seq_item.rd_en && ~seq_item.wr_en)
+  Row   6:          1  this.empty_ref_1      (seq_item.rd_en && ~seq_item.wr_en)
+
+----------------Focused Condition View-------------------
+Line       95 Item    1  (seq_item.rd_en & seq_item.wr_en)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  seq_item.rd_en         Y
+  seq_item.wr_en         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  seq_item.rd_en_0      seq_item.wr_en                
+  Row   2:          1  seq_item.rd_en_1      seq_item.wr_en                
+  Row   3:          1  seq_item.wr_en_0      seq_item.rd_en                
+  Row   4:          1  seq_item.wr_en_1      seq_item.rd_en                
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /FIFO_scoreboard_pkg --
+
+  File fifo_scoreboard.sv
+----------------Focused Expression View-----------------
+Line       105 Item    1  (this.count == 8)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+  (this.count == 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (this.count == 8)_0   -                             
+  Row   2:          1  (this.count == 8)_1   -                             
+
+----------------Focused Expression View-----------------
+Line       106 Item    1  (this.count == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+  (this.count == 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (this.count == 0)_0   -                             
+  Row   2:          1  (this.count == 0)_1   -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      42        38         4    90.47%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_scoreboard_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_scoreboard.sv
+    1                                                package FIFO_scoreboard_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_scoreboard extends uvm_scoreboard;
+    7               1                    ***0***             `uvm_component_utils(FIFO_scoreboard)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        FIFO_seqitem sb_seq_item;
+    10                                                       uvm_analysis_export #(FIFO_seqitem) sb_export;
+    11                                                       uvm_tlm_analysis_fifo #(FIFO_seqitem) sb_fifo;
+    12                                               
+    13                                                       int error_count, correct_count;
+    14                                                       
+    15                                                       logic [7:0] fifo_mem [7:0];
+    16                                                       logic [8:0] count;
+    17                                               
+    18                                                       logic [2:0] wr_ptr, rd_ptr;
+    19                                               
+    20                                                       logic [7:0] dataout_ref;
+    21                                                       logic full_ref;
+    22                                                       logic empty_ref;
+    23                                                       logic overflow_ref;
+    24                                                       logic underflow_ref;
+    25                                               
+    26                                                       function new(string name = "FIFO_scoreboard", uvm_component parent = null);
+    27              1                          1                 super.new(name,parent);
+    28                                                       endfunction
+    29                                               
+    30                                                       function void build_phase(uvm_phase phase);
+    31              1                          1                 super.build_phase(phase);
+    32              1                          1                 sb_export = new("sb_export",this);
+    33              1                          1                 sb_fifo = new("sb_fifo",this);
+    34                                                       endfunction
+    35                                               
+    36                                                       function void connect_phase(uvm_phase phase);
+    37              1                          1                 super.connect_phase(phase);
+    38              1                          1                 sb_export.connect(sb_fifo.analysis_export);
+    39                                                       endfunction
+    40                                                       
+    41                                                       task run_phase(uvm_phase phase);
+    42              1                          1                 super.run_phase(phase);
+    43              1                          1                 forever begin
+    44              1                      10018                     sb_fifo.get(sb_seq_item);
+    45              1                      10017                     ref_model(sb_seq_item);
+    46                                                               if((sb_seq_item.data_out !== dataout_ref) || (sb_seq_item.full !== full_ref) ||
+    47                                                                (sb_seq_item.empty !== empty_ref) || (sb_seq_item.overflow !== overflow_ref) || 
+    48                                                                (sb_seq_item.underflow !== underflow_ref)) begin
+    49              1                    ***0***                         `uvm_error("Scoreboard--> run_phase","Mismatch between DUT and reference model")
+    50              1                    ***0***                         error_count++;
+    51                                                               end else begin
+    52              1                      10017                         correct_count++;
+    53                                                               end
+    54                                                           end
+    55                                                       endtask
+    56                                               
+    57                                                       task ref_model(FIFO_seqitem seq_item);
+    58                                               
+    59                                                           if(!seq_item.rst_n) begin
+    60              1                        311                     dataout_ref = 8'd0;
+    61              1                        311                     full_ref = 1'd0;
+    62              1                        311                     empty_ref = 1'd1;
+    63              1                        311                     overflow_ref = 1'd0;
+    64              1                        311                     underflow_ref = 1'd0;
+    65              1                        311                     wr_ptr = 3'd0;
+    66              1                        311                     rd_ptr = 3'd0;
+    67              1                        311                     count = 3'd0;
+    68                                                           end else begin
+    69                                                               if(seq_item.wr_en && count < 8) begin
+    70              1                       5555                         fifo_mem [wr_ptr] = seq_item.data_in;
+    71              1                       5555                         wr_ptr = wr_ptr + 1'b1;   
+    72                                                               end else begin
+    73                                                                   if(seq_item.wr_en & full_ref) begin
+    74              1                       2195                             overflow_ref = 1'b1;    
+    75                                                                   end else begin
+    76              1                       1956                             overflow_ref = 1'b0;
+    77                                                                   end
+    78                                                               end
+    79                                               
+    80                                                               if(seq_item.rd_en && count != 0) begin
+    81              1                       3787                         dataout_ref = fifo_mem [rd_ptr];
+    82              1                       3787                         rd_ptr = rd_ptr + 1'b1;   
+    83                                                               end else begin
+    84                                                                   if(seq_item.rd_en & empty_ref) begin
+    85              1                        189                             underflow_ref = 1'b1;    
+    86                                                                   end else begin
+    87              1                       5730                             underflow_ref = 1'b0;
+    88                                                                   end
+    89                                                               end
+    90                                               
+    91                                                               if(({seq_item.wr_en, seq_item.rd_en} == 2'b10) && !full_ref)
+    92              1                       3288                         count = count + 1'b1;
+    93                                                               else if (({seq_item.wr_en, seq_item.rd_en} == 2'b01) && !empty_ref)
+    94              1                        790                         count = count - 1'b1;
+    95                                                               else if ({seq_item.wr_en, seq_item.rd_en} == 2'b11) begin
+    96                                                                   if(full_ref)
+    97              1                        892                             count = count - 1'b1;
+    98                                                                   else if(empty_ref)
+    99              1                        162                             count = count + 1'b1;
+    100                                                                  else 
+    101             1                       2105                             count = count;   
+    102                                                              end
+    103                                                          end
+    104                                                                      
+    105             1                      10017                 full_ref = (count == 8'd8);
+    106             1                      10017                 empty_ref = (count == 8'd0);
+    107                                              
+    108                                                      endtask
+    109                                              
+    110                                                      function void report_phase(uvm_phase phase);
+    111             1                          1                 super.report_phase(phase);;
+    112             1                          1                 `uvm_info("Scoreboard--> report_phase", $sformatf("Total correct transactions = %0d", correct_count), UVM_LOW)
+    113             1                          1                 `uvm_info("Scoreboard--> report_phase", $sformatf("Total error transactions = %0d", error_count), UVM_LOW)
+
+
+=================================================================================
+=== Instance: /FIFO_config_pkg
+=== Design Unit: work.FIFO_config_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         0        10     0.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_config_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_config.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(FIFO_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(FIFO_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(FIFO_config)
+    6               4                    ***0***             `uvm_object_utils(FIFO_config)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(FIFO_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(FIFO_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /FIFO_config_pkg --
+
+  File fifo_config.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:    ***0***  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11         1        10     9.09%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_config_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_config.sv
+    1                                                package FIFO_config_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                    
+    5                                                    class FIFO_config extends uvm_object;
+    6               1                    ***0***             `uvm_object_utils(FIFO_config)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                    ***0***     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                    ***0***     
+    6              10                    ***0***     
+    7                                                        
+    8                                                        virtual fifo_if fifo_vif;
+    9                                                
+    10                                                       uvm_active_passive_enum is_active;
+    11                                               
+    12                                                       function new(string name = "FIFO_config");
+    13              1                          1                 super.new(name);
+
+
+=================================================================================
+=== Instance: /FIFO_monitor_pkg
+=== Design Unit: work.FIFO_monitor_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_monitor_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_monitor.sv
+------------------------------------IF Branch------------------------------------
+    37                                     10017     Count coming in to IF
+    37              1                    ***0***                     `uvm_info("monitor--> run_phase",mon_seqitem.convert2string(),UVM_HIGH)
+                                           10017     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      21        18         3    85.71%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_monitor_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_monitor.sv
+    1                                                package FIFO_monitor_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_monitor extends uvm_monitor;
+    7               1                    ***0***             `uvm_component_utils(FIFO_monitor)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        virtual fifo_if mon_fifo_vif;
+    10                                                       FIFO_seqitem mon_seqitem;
+    11                                                       uvm_analysis_port #(FIFO_seqitem) mon_ap;
+    12                                               
+    13                                                       function new(string name = "FIFO_monitor", uvm_component parent = null);
+    14              1                          1                 super.new(name,parent);
+    15                                                       endfunction
+    16                                               
+    17                                                       function void build_phase(uvm_phase phase);
+    18              1                          1                 super.build_phase(phase);
+    19              1                          1                 mon_ap = new("mon_ap",this);
+    20                                                       endfunction
+    21                                               
+    22                                                       task run_phase(uvm_phase phase);
+    23              1                          1                 super.run_phase(phase);
+    24              1                          1                 forever begin
+    25              1                      10018                     mon_seqitem = FIFO_seqitem::type_id::create("mon_seqitem");
+    26              1                      10018                     @(negedge mon_fifo_vif.clk);
+    27              1                      10017                     mon_seqitem.rst_n = mon_fifo_vif.rst_n;
+    28              1                      10017                     mon_seqitem.wr_en = mon_fifo_vif.wr_en;
+    29              1                      10017                     mon_seqitem.rd_en = mon_fifo_vif.rd_en;
+    30              1                      10017                     mon_seqitem.data_in = mon_fifo_vif.data_in;
+    31              1                      10017                     mon_seqitem.data_out = mon_fifo_vif.data_out;
+    32              1                      10017                     mon_seqitem.full = mon_fifo_vif.full;
+    33              1                      10017                     mon_seqitem.empty = mon_fifo_vif.empty;
+    34              1                      10017                     mon_seqitem.overflow = mon_fifo_vif.overflow;
+    35              1                      10017                     mon_seqitem.underflow = mon_fifo_vif.underflow;
+    36              1                      10017                     mon_ap.write(mon_seqitem);
+    37              1                    ***0***                     `uvm_info("monitor--> run_phase",mon_seqitem.convert2string(),UVM_HIGH)
+
+
+=================================================================================
+=== Instance: /FIFO_driver_pkg
+=== Design Unit: work.FIFO_driver_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_driver_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_driver.sv
+------------------------------------IF Branch------------------------------------
+    27                                     10017     Count coming in to IF
+    27              1                    ***0***                     `uvm_info("driver--> run_phase",drv_seqitem.convert2string_stimulus(),UVM_HIGH)
+                                           10017     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      15        12         3    80.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_driver_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_driver.sv
+    1                                                package FIFO_driver_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_driver extends uvm_driver #(FIFO_seqitem);
+    7               1                    ***0***             `uvm_component_utils(FIFO_driver)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        virtual fifo_if drv_fifo_vif;
+    10                                                       FIFO_seqitem drv_seqitem;
+    11                                               
+    12                                                       function new(string name = "FIFO_driver", uvm_component parent = null);
+    13              1                          1                 super.new(name,parent);
+    14                                                       endfunction
+    15                                               
+    16                                                       task run_phase(uvm_phase phase);
+    17              1                          1                 super.run_phase(phase);
+    18              1                          1                 forever begin
+    19              1                      10018                     drv_seqitem = FIFO_seqitem::type_id::create("drv_seqitem");
+    20              1                      10018                     seq_item_port.get_next_item(drv_seqitem);
+    21              1                      10017                     drv_fifo_vif.rst_n = drv_seqitem.rst_n;
+    22              1                      10017                     drv_fifo_vif.wr_en = drv_seqitem.wr_en;
+    23              1                      10017                     drv_fifo_vif.rd_en = drv_seqitem.rd_en;
+    24              1                      10017                     drv_fifo_vif.data_in = drv_seqitem.data_in;
+    25              1                      10017                     @(negedge drv_fifo_vif.clk);
+    26              1                      10017                     seq_item_port.item_done();
+    27              1                    ***0***                     `uvm_info("driver--> run_phase",drv_seqitem.convert2string_stimulus(),UVM_HIGH)
+
+
+=================================================================================
+=== Instance: /FIFO_sequencer_pkg
+=== Design Unit: work.FIFO_sequencer_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         2         2    50.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_sequencer_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_sequencer.sv
+    1                                                package FIFO_sequencer_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_seqitem_pkg::*;
+    5                                                
+    6                                                    class FIFO_sequencer extends uvm_sequencer#(FIFO_seqitem);
+    7               1                    ***0***             `uvm_component_utils(FIFO_sequencer)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        function new(string name = "FIFO_sequencer", uvm_component parent = null);
+    10              1                          1                 super.new(name,parent);
+
+
+=================================================================================
+=== Instance: /FIFO_agent_pkg
+=== Design Unit: work.FIFO_agent_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         1         3    25.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_agent_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_agent.sv
+------------------------------------IF Branch------------------------------------
+    26                                         1     Count coming in to IF
+    26              1                    ***0***                 if(!uvm_config_db#(FIFO_config)::get(this,"","FIFOCFG",fifo_cfg))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    27                                   ***0***     Count coming in to IF
+    27              1                    ***0***                     `uvm_fatal("Agent--> build_phase","Unable to get the configuration object")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      15        12         3    80.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_agent_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_agent.sv
+    1                                                package FIFO_agent_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_sequencer_pkg::*;
+    5                                                import FIFO_driver_pkg::*;
+    6                                                import FIFO_monitor_pkg::*;
+    7                                                import FIFO_config_pkg::*;
+    8                                                import FIFO_seqitem_pkg::*;
+    9                                                
+    10                                                   class FIFO_agent extends uvm_agent;
+    11              1                    ***0***             `uvm_component_utils(FIFO_agent)
+    11              2                    ***0***     
+    11              3                          2     
+    12                                               
+    13                                                       FIFO_driver drv;
+    14                                                       FIFO_monitor mon;
+    15                                                       FIFO_sequencer sqr;
+    16                                                       FIFO_config fifo_cfg;
+    17                                                       uvm_analysis_port #(FIFO_seqitem) agt_ap;
+    18                                               
+    19                                                       function new(string name = "FIFO_agent", uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21                                                       endfunction
+    22                                               
+    23                                                       function void build_phase(uvm_phase phase);
+    24              1                          1                 super.build_phase(phase);
+    25                                                           
+    26                                                           if(!uvm_config_db#(FIFO_config)::get(this,"","FIFOCFG",fifo_cfg))
+    27              1                    ***0***                     `uvm_fatal("Agent--> build_phase","Unable to get the configuration object")
+    28                                               
+    29              1                          1                 drv = FIFO_driver::type_id::create("drv",this);
+    30              1                          1                 sqr = FIFO_sequencer::type_id::create("sqr",this);
+    31              1                          1                 mon = FIFO_monitor::type_id::create("mon",this);
+    32              1                          1                 agt_ap = new("agt_ap",this);
+    33                                                       endfunction
+    34                                               
+    35                                                       function void connect_phase(uvm_phase phase);
+    36              1                          1                 super.connect_phase(phase);
+    37              1                          1                 drv.drv_fifo_vif = fifo_cfg.fifo_vif;
+    38              1                          1                 mon.mon_fifo_vif = fifo_cfg.fifo_vif;
+    39              1                          1                 drv.seq_item_port.connect(sqr.seq_item_export);
+    40              1                          1                 mon.mon_ap.connect(agt_ap);
+
+
+=================================================================================
+=== Instance: /FIFO_env_pkg
+=== Design Unit: work.FIFO_env_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11         9         2    81.81%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_env_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_env.sv
+    1                                                package FIFO_env_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_agent_pkg::*;
+    5                                                import FIFO_scoreboard_pkg::*;
+    6                                                import FIFO_coverage_pkg::*;
+    7                                                
+    8                                                    class FIFO_env extends uvm_env;
+    9               1                    ***0***             `uvm_component_utils(FIFO_env)
+    9               2                    ***0***     
+    9               3                          2     
+    10                                               
+    11                                                       FIFO_agent agt;
+    12                                                       FIFO_scoreboard sb;
+    13                                                       FIFO_coverage cov;
+    14                                               
+    15                                                       function new(string name = "FIFO_env", uvm_component parent = null);
+    16              1                          1                 super.new(name,parent);
+    17                                                       endfunction
+    18                                               
+    19                                                       function void build_phase(uvm_phase phase);
+    20              1                          1                 super.build_phase(phase);
+    21              1                          1                 agt = FIFO_agent::type_id::create("agt",this);
+    22              1                          1                 sb = FIFO_scoreboard::type_id::create("sb",this);
+    23              1                          1                 cov = FIFO_coverage::type_id::create("cov",this);
+    24                                                       endfunction
+    25                                               
+    26                                                       function void connect_phase(uvm_phase phase);
+    27              1                          1                 super.connect_phase(phase);
+    28              1                          1                 agt.agt_ap.connect(sb.sb_export);
+    29              1                          1                 agt.agt_ap.connect(cov.cov_export);
+
+
+=================================================================================
+=== Instance: /FIFO_test_pkg
+=== Design Unit: work.FIFO_test_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        20         9        11    45.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /FIFO_test_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_test.sv
+------------------------------------IF Branch------------------------------------
+    33                                         1     Count coming in to IF
+    33              1                    ***0***                 if(!uvm_config_db#(virtual fifo_if)::get(this,"","FIFO_IF",fifo_cfg.fifo_vif))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    34                                   ***0***     Count coming in to IF
+    34              1                    ***0***                     `uvm_fatal("Test--> build_phase","Unable to get virtual interface from configuration")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    43                                         1     Count coming in to IF
+    43              1                          1                 `uvm_info("run_phase","Reset asserted", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    45                                         1     Count coming in to IF
+    45              1                          1                 `uvm_info("run_phase","Reset Deasserted", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                         1     Count coming in to IF
+    47              1                          1                 `uvm_info("run_phase","Write Stimulus started", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    49                                         1     Count coming in to IF
+    49              1                          1                 `uvm_info("run_phase","Write Stimulus ended", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    51                                         1     Count coming in to IF
+    51              1                          1                 `uvm_info("run_phase","Read Stimulus started", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    53                                         1     Count coming in to IF
+    53              1                          1                 `uvm_info("run_phase","Read Stimulus ended", UVM_LOW)   
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                         1     Count coming in to IF
+    55              1                          1                 `uvm_info("run_phase","Main Stimulus started", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    57                                         1     Count coming in to IF
+    57              1                          1                 `uvm_info("run_phase","Main Stimulus ended", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      28        25         3    89.28%
+
+================================Statement Details================================
+
+Statement Coverage for instance /FIFO_test_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File fifo_test.sv
+    1                                                package FIFO_test_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import FIFO_env_pkg::*;
+    5                                                import FIFO_sequence_pkg::*;
+    6                                                import FIFO_config_pkg::*;
+    7                                                
+    8                                                    class FIFO_test extends uvm_test;
+    9               1                    ***0***             `uvm_component_utils(FIFO_test)
+    9               2                    ***0***     
+    9               3                          4     
+    10                                               
+    11                                                       FIFO_env env;
+    12                                                       FIFO_reset_sequence rst_seq;
+    13                                                       FIFO_main_sequence main_seq;
+    14                                                       FIFO_read_sequence read_seq;
+    15                                                       FIFO_write_sequence write_seq;
+    16                                                       FIFO_config fifo_cfg;
+    17                                                       virtual fifo_if fifo_vif;
+    18                                               
+    19                                                       function new(string name = "FIFO_test", uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21                                                       endfunction
+    22                                               
+    23                                                       function void build_phase(uvm_phase phase);
+    24              1                          1                 super.build_phase(phase);
+    25                                                           
+    26              1                          1                 env = FIFO_env::type_id::create("env",this);
+    27              1                          1                 rst_seq = FIFO_reset_sequence::type_id::create("rst_seq");
+    28              1                          1                 main_seq = FIFO_main_sequence::type_id::create("main_seq");
+    29              1                          1                 read_seq = FIFO_read_sequence::type_id::create("read_seq");
+    30              1                          1                 write_seq = FIFO_write_sequence::type_id::create("write_seq");
+    31              1                          1                 fifo_cfg = FIFO_config::type_id::create("fifo_cfg");
+    32                                               
+    33                                                           if(!uvm_config_db#(virtual fifo_if)::get(this,"","FIFO_IF",fifo_cfg.fifo_vif))
+    34              1                    ***0***                     `uvm_fatal("Test--> build_phase","Unable to get virtual interface from configuration")
+    35                                                               
+    36              1                          1                 uvm_config_db#(FIFO_config)::set(this,"*","FIFOCFG",fifo_cfg);
+    37                                                       endfunction
+    38                                               
+    39                                                       task run_phase(uvm_phase phase);
+    40              1                          1                 super.run_phase(phase);
+    41              1                          1                 phase.raise_objection(this);
+    42                                               
+    43              1                          1                 `uvm_info("run_phase","Reset asserted", UVM_LOW)
+    44              1                          1                 rst_seq.start(env.agt.sqr);
+    45              1                          1                 `uvm_info("run_phase","Reset Deasserted", UVM_LOW)
+    46                                               
+    47              1                          1                 `uvm_info("run_phase","Write Stimulus started", UVM_LOW)
+    48              1                          1                 write_seq.start(env.agt.sqr);
+    49              1                          1                 `uvm_info("run_phase","Write Stimulus ended", UVM_LOW)
+    50                                               
+    51              1                          1                 `uvm_info("run_phase","Read Stimulus started", UVM_LOW)
+    52              1                          1                 read_seq.start(env.agt.sqr);
+    53              1                          1                 `uvm_info("run_phase","Read Stimulus ended", UVM_LOW)   
+    54                                               
+    55              1                          1                 `uvm_info("run_phase","Main Stimulus started", UVM_LOW)
+    56              1                          1                 main_seq.start(env.agt.sqr);
+    57              1                          1                 `uvm_info("run_phase","Main Stimulus ended", UVM_LOW)
+    58                                               
+    59              1                          1                 phase.drop_objection(this);
+
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /FIFO_coverage_pkg/FIFO_coverage/fifo_cvg        92.50%        100          -    Uncovered            
+    covered/total bins:                                    38         44          -                      
+    missing/total bins:                                     6         44          -                      
+    % Hit:                                             86.36%        100          -                      
+    Coverpoint wr_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      2011          1          -    Covered              
+        bin auto[1]                                      8006          1          -    Covered              
+    Coverpoint rd_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      5935          1          -    Covered              
+        bin auto[1]                                      4082          1          -    Covered              
+    Coverpoint overflow_cvg                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      6819          1          -    Covered              
+        bin auto[1]                                      3198          1          -    Covered              
+    Coverpoint full_cvg                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      7231          1          -    Covered              
+        bin auto[1]                                      2786          1          -    Covered              
+    Coverpoint empty_cvg                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      9562          1          -    Covered              
+        bin auto[1]                                       455          1          -    Covered              
+    Coverpoint underflow_cvg                          100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                      9715          1          -    Covered              
+        bin auto[1]                                       302          1          -    Covered              
+    Cross overflow_C                                   75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                1297          1          -    Covered              
+            bin <auto[1],auto[0],auto[1]>                1901          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                1953          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 832          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                2855          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1179          1          -    Covered              
+            bin <auto[0],*,auto[1]>                         0          1          2    ZERO                 
+    Cross full_C                                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[0],auto[1]>                2502          1          -    Covered              
+            bin <auto[0],auto[0],auto[1]>                 284          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3250          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 832          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                2254          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                 895          1          -    Covered              
+            bin <*,auto[1],auto[1]>                         0          1          2    ZERO                 
+    Cross empty_C                                     100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                  91          1          -    Covered              
+            bin <auto[0],auto[1],auto[1]>                 114          1          -    Covered              
+            bin <auto[1],auto[0],auto[1]>                 165          1          -    Covered              
+            bin <auto[0],auto[0],auto[1]>                  85          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3159          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 718          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                4591          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1094          1          -    Covered              
+    Cross underflow_C                                  75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],auto[1],auto[1]>                 250          1          -    Covered              
+            bin <auto[0],auto[1],auto[1]>                  52          1          -    Covered              
+            bin <auto[1],auto[1],auto[0]>                3000          1          -    Covered              
+            bin <auto[0],auto[1],auto[0]>                 780          1          -    Covered              
+            bin <auto[1],auto[0],auto[0]>                4756          1          -    Covered              
+            bin <auto[0],auto[0],auto[0]>                1179          1          -    Covered              
+            bin <*,auto[0],auto[1]>                         0          1          2    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 92.50%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/fifo_top/dut/cover__full_detection      fifo   Verilog  SVA  fifo.v(119)     2701 Covered   
+/fifo_top/dut/cover__empty_detection     fifo   Verilog  SVA  fifo.v(111)      444 Covered   
+/fifo_top/dut/cover__underflow_detection fifo   Verilog  SVA  fifo.v(103)      183 Covered   
+/fifo_top/dut/cover__overflow_detection  fifo   Verilog  SVA  fifo.v(95)      2142 Covered   
+/fifo_top/dut/cover__reset_bahvior       fifo   Verilog  SVA  fifo.v(87)       311 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 5
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/fifo_top/dut/assert__full_detection
+                     fifo.v(118)                        0          1
+/fifo_top/dut/assert__empty_detection
+                     fifo.v(110)                        0          1
+/fifo_top/dut/assert__underflow_detection
+                     fifo.v(102)                        0          1
+/fifo_top/dut/assert__overflow_detection
+                     fifo.v(94)                         0          1
+/fifo_top/dut/assert__reset_bahvior
+                     fifo.v(86)                         0          1
+/FIFO_sequence_pkg/FIFO_write_sequence/body/#ublk#38615015#39/immed__41
+                     fifo_sequence.sv(41)               0          1
+/FIFO_sequence_pkg/FIFO_read_sequence/body/#ublk#38615015#64/immed__66
+                     fifo_sequence.sv(66)               0          1
+/FIFO_sequence_pkg/FIFO_main_sequence/body/#ublk#38615015#89/immed__91
+                     fifo_sequence.sv(91)               0          1
+
+Total Coverage By Instance (filtered view): 81.14%
+

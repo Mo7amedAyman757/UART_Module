@@ -1,0 +1,31 @@
+# Current time Fri Dec 11 21:01:42 2026
+# Program = vish
+# Id = "2021.1"
+# Version = "2021.01"
+# Date = "Jan 19 2021"
+# Platform = win64
+
+Exception c0000005 has occurred at address 21f31460. Traceback:
+# 0    0x21f31460: '<unknown (@0x21f31460)>'
+# 1    0x403cc92d: 'Ucdb_Init + 0x3330d'
+# 2    0x4011f81d: '<unknown (@0x4011f81d)>'
+# 3    0x40129945: '<unknown (@0x40129945)>'
+# 4    0x73807103: 'TclNRRunCallbacks + 0x63'
+# 5    0x73808974: 'Tcl_EvalEx + 0xa34'
+# 6    0x73807f68: 'Tcl_EvalEx + 0x28'
+# 7    0x739d431a: 'Tk_BindEvent + 0x91a'
+# 8    0x73a0bd41: 'TkBindEventProc + 0x291'
+# 9    0x73a1c614: 'Tk_HandleEvent + 0x2f4'
+# 10   0x73a1b2da: 'TkDeleteThreadExitHandler + 0x31a'
+# 11   0x738ba56d: 'Tcl_ServiceEvent + 0xed'
+# 12   0x738ba9e4: 'Tcl_DoOneEvent + 0x184'
+# 13   0x73a1aee5: 'Tk_MainLoop + 0x25'
+# 14   0x73a5d282: 'Tk_MainEx + 0x932'
+# 15   0x401ab032: 'Mtirpc_Init + 0x23642'
+# 16   0x401adc14: 'Mtirpc_Init + 0x26224'
+# 17   0x40771eb0: 'Tclsqlite3_Init + 0x1c000'
+# 18   0x422ddda7: 'BaseThreadInitThunk + 0x17'
+# 19   0x43f79c5c: 'RtlUserThreadStart + 0x2c'
+StackWalk failed 0
+# End of Stack Trace
+

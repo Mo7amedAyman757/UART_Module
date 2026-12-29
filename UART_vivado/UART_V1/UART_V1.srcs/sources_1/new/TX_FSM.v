@@ -54,7 +54,6 @@ module TX_FSM(
     
     assign Txen_detect = !tx_delay && tx_en;
 	 
-	 
     //Sequential logic                         
     always @(posedge clk or negedge areset_n)
     begin

@@ -1,0 +1,641 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/TX_fsm
+T_opt
+Z1 !s11d D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/work 0 
+Z2 !s11d RX_if 1 0 
+Z3 !s11d tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/work 1 0 
+!s11d RX_test_pkg D:/Career 0 
+R1
+R2
+R3
+!s11d RX_monitor_pkg D:/Career 0 
+R1
+R2
+R3
+!s11d RX_driver_pkg D:/Career 0 
+R1
+R2
+R3
+!s11d RX_config_pkg D:/Career 0 
+!s110 1798206635
+VQ2b=emg`oA3U3D6IECLND1
+04 6 4 work RX_top fast 0
+=1-902e16e4070c-6b2e74aa-315-4ce4
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+XRX_agent_pkg
+Z5 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z6 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+Z7 DXx4 work 13 RX_config_pkg 0 22 HTd86_[;zAZnd7ZWadOXQ0
+Z8 DXx4 work 14 RX_seqitem_pkg 0 22 dAh2XOP`nTj9UbB3[GzfI0
+Z9 DXx4 work 16 RX_sequencer_pkg 0 22 K0R@Q@a5lZ@1iYlZETJ?R1
+Z10 DXx4 work 13 RX_driver_pkg 0 22 eEQ6b@b1?KO]XCM3b4:F>3
+Z11 DXx4 work 14 RX_monitor_pkg 0 22 Fd0hgQ^[7^K<XfP[K8H[g1
+Z12 !s110 1798206634
+!i10b 1
+!s100 V=GWQiMI]IUO55VJhMeKI0
+IeMMEQ181]P6V@Na=]OOf22
+S1
+Z13 dD:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm
+w1798199554
+8RX_agent.sv
+FRX_agent.sv
+Z14 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z15 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z16 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z17 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z18 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z19 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z20 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z21 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z22 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z23 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z24 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z25 FC:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+!i122 85
+Z26 L0 1 0
+VeMMEQ181]P6V@Na=]OOf22
+Z27 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z28 !s108 1798206633.000000
+Z29 !s107 C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|RX_top.sv|RX_fsm.v|RX_test.sv|RX_env.sv|RX_agent.sv|RX_sequencer.sv|RX_scoreboard.sv|RX_coverage.sv|RX_monitor.sv|RX_driver.sv|RX_if.sv|RX_config.sv|RX_sequence.sv|RX_seqitem.sv|
+Z30 !s90 -reportprogress|300|-sv|+define+SIM|+cover=bcesf|-f|src_files.list|
+!i113 0
+Z31 !s102 +cover=bcesf
+Z32 o-sv +cover=bcesf -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z33 !s92 -sv +define+SIM +cover=bcesf -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+n@r@x_agent_pkg
+XRX_config_pkg
+Z34 !s115 RX_if
+R5
+R6
+R12
+!i10b 1
+!s100 nFU6hzzj@NBieDN8IW[TX1
+IHTd86_[;zAZnd7ZWadOXQ0
+S1
+R13
+w1796998926
+8RX_config.sv
+FRX_config.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VHTd86_[;zAZnd7ZWadOXQ0
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_config_pkg
+XRX_coverage_pkg
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 DmW72AlC7Iag`LSD0D]SK1
+I]5d[UGQbme@W?;4BL7SB_1
+S1
+R13
+Z35 w1798206445
+8RX_coverage.sv
+FRX_coverage.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+V]5d[UGQbme@W?;4BL7SB_1
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_coverage_pkg
+XRX_driver_pkg
+R34
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 H[`G57JeW5`n_QQ2lmURW3
+IeEQ6b@b1?KO]XCM3b4:F>3
+S1
+R13
+w1798206518
+8RX_driver.sv
+FRX_driver.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VeEQ6b@b1?KO]XCM3b4:F>3
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_driver_pkg
+XRX_env_pkg
+R5
+R6
+R7
+R8
+R9
+R10
+R11
+Z36 DXx4 work 12 RX_agent_pkg 0 22 eMMEQ181]P6V@Na=]OOf22
+Z37 DXx4 work 17 RX_scoreboard_pkg 0 22 XmiJ6_;AH7b9m6MSTPe2_3
+Z38 DXx4 work 15 RX_coverage_pkg 0 22 ]5d[UGQbme@W?;4BL7SB_1
+R12
+!i10b 1
+!s100 dEHU832U?GLQ14bKLTX:71
+IzAHfLA<FkN6?_a1bKHI`z0
+S1
+R13
+w1798199568
+8RX_env.sv
+FRX_env.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VzAHfLA<FkN6?_a1bKHI`z0
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_env_pkg
+vRX_fsm
+R5
+R12
+!i10b 1
+!s100 3bcaz8iIzFlFQS1;J8X`J0
+IcGToLFcF>B<CKVWV^zkT21
+S1
+R13
+w1797021318
+8RX_fsm.v
+FRX_fsm.v
+!i122 85
+L0 1 91
+Z39 VDg1SIo80bB@j0V0VzS_@n1
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_fsm
+YRX_if
+R5
+R12
+!i10b 1
+!s100 IWKSj5h6L@>`alVXR`aLj1
+IaXIZhg4`]>3KQ2DIWR]510
+S1
+R13
+w1796998600
+8RX_if.sv
+FRX_if.sv
+!i122 85
+R26
+R39
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_if
+XRX_monitor_pkg
+R34
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 iAZS3NfZ0UYL]iDfi]9dN0
+IFd0hgQ^[7^K<XfP[K8H[g1
+S1
+R13
+R35
+8RX_monitor.sv
+FRX_monitor.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VFd0hgQ^[7^K<XfP[K8H[g1
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_monitor_pkg
+XRX_scoreboard_pkg
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 TYa^BRoSeA5XP=_i_<R8B2
+IXmiJ6_;AH7b9m6MSTPe2_3
+S1
+R13
+w1798206596
+8RX_scoreboard.sv
+FRX_scoreboard.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VXmiJ6_;AH7b9m6MSTPe2_3
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_scoreboard_pkg
+XRX_seqitem_pkg
+R5
+R6
+R12
+!i10b 1
+!s100 cnzfEn`?NLUWA;a8GGo1_2
+IdAh2XOP`nTj9UbB3[GzfI0
+S1
+R13
+R35
+8RX_seqitem.sv
+FRX_seqitem.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VdAh2XOP`nTj9UbB3[GzfI0
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_seqitem_pkg
+XRX_sequence_pkg
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 IQl96G_6MFA0oOKFZ5kU_0
+IDdY>S;h3^eAlnFL4fN1Fg1
+S1
+R13
+w1797864769
+8RX_sequence.sv
+FRX_sequence.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VDdY>S;h3^eAlnFL4fN1Fg1
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_sequence_pkg
+XRX_sequencer_pkg
+R5
+R6
+R8
+R12
+!i10b 1
+!s100 7R=Z>OP5B16XdM<mVfPWE0
+IK0R@Q@a5lZ@1iYlZETJ?R1
+S1
+R13
+w1797014780
+8RX_sequencer.sv
+FRX_sequencer.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VK0R@Q@a5lZ@1iYlZETJ?R1
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_sequencer_pkg
+XRX_test_pkg
+R34
+R5
+R6
+R8
+Z40 DXx4 work 15 RX_sequence_pkg 0 22 DdY>S;h3^eAlnFL4fN1Fg1
+R7
+R9
+R10
+R11
+R36
+R37
+R38
+Z41 DXx4 work 10 RX_env_pkg 0 22 zAHfLA<FkN6?_a1bKHI`z0
+R12
+!i10b 1
+!s100 RIA5Ak_@AESF4@K3^Maao3
+ITfRKRW8FGGAm]GY1MH^j60
+S1
+R13
+w1797868252
+8RX_test.sv
+FRX_test.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+R26
+VTfRKRW8FGGAm]GY1MH^j60
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_test_pkg
+vRX_top
+R5
+R6
+R8
+R40
+R7
+R9
+R10
+R11
+R36
+R37
+R38
+R41
+DXx4 work 11 RX_test_pkg 0 22 TfRKRW8FGGAm]GY1MH^j60
+R12
+!i10b 1
+!s100 5ldaKbQQnBEzXII0b6bmC3
+IdUdJBGbl@^FjVN?jFJKjT1
+S1
+R13
+w1797865505
+8RX_top.sv
+FRX_top.sv
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+!i122 85
+L0 1 6510
+R39
+R27
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 0
+R31
+R32
+R33
+R4
+n@r@x_top

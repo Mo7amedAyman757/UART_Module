@@ -1,0 +1,15 @@
+# Compile of RX_agent.sv failed with 39 errors.
+# Compile of RX_config.sv failed with 4 errors.
+# Compile of RX_coverage.sv failed with 11 errors.
+# Compile of RX_driver.sv failed with 11 errors.
+# Compile of RX_env.sv failed with 60 errors.
+# Compile of RX_fsm.v was successful.
+# Compile of RX_if.sv was successful.
+# Compile of RX_monitor.sv failed with 11 errors.
+# Compile of RX_scoreboard.sv failed with 11 errors.
+# Compile of RX_seqitem.sv failed with 4 errors.
+# Compile of RX_sequence.sv failed with 11 errors.
+# Compile of RX_sequencer.sv failed with 11 errors.
+# Compile of RX_test.sv failed with 74 errors.
+# Compile of RX_top.sv failed with 82 errors.
+# 14 compiles, 12 failed with 329 errors.

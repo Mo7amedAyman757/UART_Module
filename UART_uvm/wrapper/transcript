@@ -1,0 +1,456 @@
+# do run.do wrapper_test
+# wrapper_test
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:48:27 on Dec 28,2026
+# vlog -sv "+define+SIM" "+cover=bcesf" -f src_files.list 
+# -- Compiling interface wrapper_if
+# -- Compiling interface fifo_if
+# -- Compiling interface RX_if
+# -- Compiling interface TX_if
+# -- Compiling interface baudrate_if
+# -- Compiling module fifo
+# ** Warning: fifo.v(81): (vlog-2186) SystemVerilog testbench feature
+# (randomization, coverage or assertion) detected in the design.
+# These features are only supported in Questasim.
+# ** Warning: fifo.v(81): (vlog-2186) SystemVerilog testbench feature
+# (randomization, coverage or assertion) detected in the design.
+# These features are only supported in Questasim.
+# ** Warning: fifo.v(86): (vlog-2186) SystemVerilog testbench feature
+# (randomization, coverage or assertion) detected in the design.
+# These features are only supported in Questasim.
+# -- Compiling module baudrate
+# -- Compiling module RX_fsm
+# ** Note: (vlog-143) Recognized 1 FSM in module "RX_fsm(verilog)".
+# -- Compiling module TX_fsm
+# ** Note: (vlog-143) Recognized 1 FSM in module "TX_fsm(verilog)".
+# -- Compiling module uart_wrapper
+# -- Compiling package FIFO_config_pkg
+# ** Error: fifo_Config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(3): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(5): Error in class extension specification.
+# -- Compiling package baudrate_config_pkg
+# ** Error: fifo_Config.sv(6): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(7): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(9): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(9): Error in class extension specification.
+# -- Compiling package RX_config_pkg
+# ** Error: fifo_Config.sv(10): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(11): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(13): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(13): Error in class extension specification.
+# -- Compiling package TX_config_pkg
+# ** Error: fifo_Config.sv(14): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(15): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(17): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(17): Error in class extension specification.
+# -- Compiling package wrapper_config_pkg
+# ** Error: fifo_Config.sv(18): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(19): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(21): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(21): Error in class extension specification.
+# -- Compiling package FIFO_seqitem_pkg
+# ** Error: fifo_Config.sv(22): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(23): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(25): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(25): Error in class extension specification.
+# -- Compiling package TX_seqitem_pkg
+# ** Error: fifo_Config.sv(26): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(27): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(29): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(29): Error in class extension specification.
+# -- Compiling package RX_seqitem_pkg
+# ** Error: fifo_Config.sv(30): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(31): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(33): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(33): Error in class extension specification.
+# -- Compiling package baudrate_seqitem_pkg
+# ** Error: fifo_Config.sv(34): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(35): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(37): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(37): Error in class extension specification.
+# -- Compiling package wrapper_seqitem_pkg
+# ** Error: fifo_Config.sv(38): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(39): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) fifo_Config.sv(41): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(41): Error in class extension specification.
+# -- Compiling package FIFO_sequence_pkg
+# ** Error: fifo_Config.sv(42): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: fifo_Config.sv(43): Cannot open `include file "uvm_macros.svh".
+# -- Importing package FIFO_seqitem_pkg
+# ** Error: fifo_seqitem.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) fifo_seqitem.sv(5): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_seqitem.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) fifo_Config.sv(46): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(46): Error in class extension specification.
+# ** Error: (vlog-13069) fifo_Config.sv(46): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package RX_sequence_pkg
+# ** Error: RX_sequence.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_sequence.sv(3): Cannot open `include file "uvm_macros.svh".
+# -- Importing package RX_seqitem_pkg
+# ** Error: RX_seqitem.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_seqitem.sv(5): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_seqitem.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) RX_sequence.sv(6): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_sequence.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) RX_sequence.sv(6): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package wrapper_sequence_pkg
+# ** Error: wrapper_sequence.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package wrapper_seqitem_pkg
+# ** Error: wrapper_seqitem.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_seqitem.sv(5): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_seqitem.sv(5): Error in class extension specification.
+# ** Error: wrapper_sequence.sv(4): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_sequence.sv(6): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_sequence.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) wrapper_sequence.sv(6): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package FIFO_driver_pkg
+# ** Error: FIFO_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_driver.sv(3): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) FIFO_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_driver.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) FIFO_driver.sv(6): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package FIFO_agent_pkg
+# ** Error: FIFO_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_agent.sv(3): Cannot open `include file "uvm_macros.svh".
+# -- Importing package FIFO_sequencer_pkg
+# ** Error: FIFO_sequencer.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_sequencer.sv(6): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_sequencer.sv(6): Error in class extension specification.
+# -- Importing package FIFO_driver_pkg
+# ** Error: FIFO_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_driver.sv(6): Error in class extension specification.
+# -- Importing package FIFO_monitor_pkg
+# ** Error: FIFO_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_monitor.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) FIFO_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(10): Error in class extension specification.
+# -- Compiling package FIFO_scoreboard_pkg
+# ** Error: FIFO_agent.sv(11): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_agent.sv(12): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) FIFO_agent.sv(15): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(15): Error in class extension specification.
+# -- Compiling package FIFO_coverage_pkg
+# ** Error: FIFO_agent.sv(16): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_agent.sv(17): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) FIFO_agent.sv(20): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(20): Error in class extension specification.
+# -- Compiling package FIFO_env_pkg
+# ** Error: FIFO_agent.sv(21): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_agent.sv(22): Cannot open `include file "uvm_macros.svh".
+# -- Importing package FIFO_agent_pkg
+# ** Error: FIFO_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package FIFO_config_pkg
+# ** Error: fifo_Config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) fifo_Config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: fifo_Config.sv(5): Error in class extension specification.
+# ** Error: (vlog-2019) Recursive import of package FIFO_config_pkg found while importing package FIFO_agent_pkg.
+# ** Error: (vlog-13069) FIFO_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(10): Error in class extension specification.
+# -- Importing package FIFO_scoreboard_pkg
+# ** Error: FIFO_scoreboard.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_scoreboard.sv(6): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_scoreboard.sv(6): Error in class extension specification.
+# -- Importing package FIFO_coverage_pkg
+# ** Error: FIFO_coverage.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_coverage.sv(6): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_coverage.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) FIFO_agent.sv(27): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(27): Error in class extension specification.
+# -- Compiling package baudrate_sequencer_pkg
+# ** Error: FIFO_agent.sv(28): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: FIFO_agent.sv(29): Cannot open `include file "uvm_macros.svh".
+# -- Importing package baudrate_seqitem_pkg
+# ** Error: baudrate_seqitem.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_seqitem.sv(5): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_seqitem.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) FIFO_agent.sv(32): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_agent.sv(32): Error in class extension specification.
+# ** Error: (vlog-13069) FIFO_agent.sv(32): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package baudrate_monitor_pkg
+# ** Error: baudrate_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(3): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) baudrate_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(6): Error in class extension specification.
+# -- Compiling package baudrate_agent_pkg
+# ** Error: baudrate_monitor.sv(7): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(8): Cannot open `include file "uvm_macros.svh".
+# -- Importing package baudrate_driver_pkg
+# ** Error: baudrate_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_driver.sv(6): Error in class extension specification.
+# -- Importing package baudrate_monitor_pkg
+# ** Error: baudrate_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(6): Error in class extension specification.
+# -- Importing package baudrate_sequencer_pkg
+# ** Error: baudrate_sequencer.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_sequencer.sv(6): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_sequencer.sv(6): Error in class extension specification.
+# -- Importing package baudrate_config_pkg
+# ** Error: baudrate_config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_config.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) baudrate_monitor.sv(15): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(15): Error in class extension specification.
+# -- Compiling package baudrate_scoreboard_pkg
+# ** Error: baudrate_monitor.sv(16): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(17): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) baudrate_monitor.sv(20): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(20): Error in class extension specification.
+# -- Compiling package baudrate_coverage_pkg
+# ** Error: baudrate_monitor.sv(21): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(22): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) baudrate_monitor.sv(25): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(25): Error in class extension specification.
+# -- Compiling package baudrate_env_pkg
+# ** Error: baudrate_monitor.sv(26): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(27): Cannot open `include file "uvm_macros.svh".
+# -- Importing package baudrate_agent_pkg
+# ** Error: baudrate_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_agent.sv(10): Error in class extension specification.
+# -- Importing package baudrate_scoreboard_pkg
+# ** Error: baudrate_scoreboard.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_scoreboard.sv(6): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_scoreboard.sv(6): Error in class extension specification.
+# -- Importing package baudrate_coverage_pkg
+# ** Error: baudrate_coverage.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_coverage.sv(6): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_coverage.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) baudrate_monitor.sv(32): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(32): Error in class extension specification.
+# -- Compiling package TX_sequencer_pkg
+# ** Error: baudrate_monitor.sv(33): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: baudrate_monitor.sv(34): Cannot open `include file "uvm_macros.svh".
+# -- Importing package TX_seqitem_pkg
+# ** Error: TX_seqitem.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_seqitem.sv(5): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_seqitem.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) baudrate_monitor.sv(37): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_monitor.sv(37): Error in class extension specification.
+# ** Error: (vlog-13069) baudrate_monitor.sv(37): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package TX_monitor_pkg
+# ** Error: TX_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(3): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) TX_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(6): Error in class extension specification.
+# -- Compiling package TX_agent_pkg
+# ** Error: TX_monitor.sv(7): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(8): Cannot open `include file "uvm_macros.svh".
+# -- Importing package TX_driver_pkg
+# ** Error: TX_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_driver.sv(6): Error in class extension specification.
+# -- Importing package TX_monitor_pkg
+# ** Error: TX_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(6): Error in class extension specification.
+# -- Importing package TX_sequencer_pkg
+# ** Error: TX_sequencer.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_sequencer.sv(6): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_sequencer.sv(6): Error in class extension specification.
+# -- Importing package TX_config_pkg
+# ** Error: TX_config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_config.sv(5): Error in class extension specification.
+# ** Error: (vlog-13069) TX_monitor.sv(15): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(15): Error in class extension specification.
+# -- Compiling package TX_scoreboard_pkg
+# ** Error: TX_monitor.sv(16): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(17): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) TX_monitor.sv(22): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(22): Error in class extension specification.
+# -- Compiling package TX_coverage_pkg
+# ** Error: TX_monitor.sv(23): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(24): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) TX_monitor.sv(27): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(27): Error in class extension specification.
+# -- Compiling package TX_env_pkg
+# ** Error: TX_monitor.sv(28): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(29): Cannot open `include file "uvm_macros.svh".
+# -- Importing package TX_coverage_pkg
+# ** Error: TX_coverage.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_coverage.sv(6): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_coverage.sv(6): Error in class extension specification.
+# -- Importing package TX_scoreboard_pkg
+# ** Error: TX_scoreboard.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_scoreboard.sv(8): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_scoreboard.sv(8): Error in class extension specification.
+# -- Importing package TX_agent_pkg
+# ** Error: TX_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_agent.sv(10): Error in class extension specification.
+# ** Error: (vlog-13069) TX_monitor.sv(34): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(34): Error in class extension specification.
+# -- Compiling package RX_sequencer_pkg
+# ** Error: TX_monitor.sv(35): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: TX_monitor.sv(36): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) TX_monitor.sv(39): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_monitor.sv(39): Error in class extension specification.
+# ** Error: (vlog-13069) TX_monitor.sv(39): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package RX_monitor_pkg
+# ** Error: RX_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(3): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) RX_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(6): Error in class extension specification.
+# -- Compiling package RX_agent_pkg
+# ** Error: RX_monitor.sv(7): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(8): Cannot open `include file "uvm_macros.svh".
+# -- Importing package RX_config_pkg
+# ** Error: RX_config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_config.sv(5): Error in class extension specification.
+# -- Importing package RX_sequencer_pkg
+# ** Error: RX_sequencer.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_sequencer.sv(6): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_sequencer.sv(6): Error in class extension specification.
+# -- Importing package RX_driver_pkg
+# ** Error: RX_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_driver.sv(6): Error in class extension specification.
+# -- Importing package RX_monitor_pkg
+# ** Error: RX_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_monitor.sv(6): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) RX_monitor.sv(15): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(15): Error in class extension specification.
+# -- Compiling package RX_scoreboard_pkg
+# ** Error: RX_monitor.sv(16): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(17): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) RX_monitor.sv(20): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(20): Error in class extension specification.
+# -- Compiling package RX_coverage_pkg
+# ** Error: RX_monitor.sv(21): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(22): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) RX_monitor.sv(25): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(25): Error in class extension specification.
+# -- Compiling package RX_env_pkg
+# ** Error: RX_monitor.sv(26): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(27): Cannot open `include file "uvm_macros.svh".
+# -- Importing package RX_agent_pkg
+# ** Error: RX_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_agent.sv(10): Error in class extension specification.
+# -- Importing package RX_scoreboard_pkg
+# ** Error: RX_scoreboard.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_scoreboard.sv(6): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_scoreboard.sv(6): Error in class extension specification.
+# -- Importing package RX_coverage_pkg
+# ** Error: RX_coverage.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_coverage.sv(6): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_coverage.sv(6): Error in class extension specification.
+# ** Error: (vlog-13069) RX_monitor.sv(32): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(32): Error in class extension specification.
+# -- Compiling package wrapper_sequencer_pkg
+# ** Error: RX_monitor.sv(33): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: RX_monitor.sv(35): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) RX_monitor.sv(37): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_monitor.sv(37): Error in class extension specification.
+# ** Error: (vlog-13069) RX_monitor.sv(37): near "#": syntax error, unexpected '#', expecting class.
+# -- Compiling package wrapper_monitor_pkg
+# ** Error: wrapper_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: wrapper_monitor.sv(5): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(7): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(7): Error in class extension specification.
+# -- Compiling package wrapper_agent_pkg
+# ** Error: wrapper_monitor.sv(8): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package wrapper_driver_pkg
+# ** Error: wrapper_driver.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_driver.sv(6): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_driver.sv(6): Error in class extension specification.
+# -- Importing package wrapper_sequencer_pkg
+# ** Error: wrapper_sequencer.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_sequencer.sv(6): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_sequencer.sv(6): Error in class extension specification.
+# -- Importing package wrapper_monitor_pkg
+# ** Error: wrapper_monitor.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_monitor.sv(7): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(7): Error in class extension specification.
+# -- Importing package wrapper_config_pkg
+# ** Error: wrapper_config.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_config.sv(5): near "uvm_object": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_config.sv(5): Error in class extension specification.
+# ** Error: wrapper_monitor.sv(14): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(16): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(16): Error in class extension specification.
+# -- Compiling package wrapper_scoreboard_pkg
+# ** Error: wrapper_monitor.sv(17): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: wrapper_monitor.sv(20): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(23): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(23): Error in class extension specification.
+# -- Compiling package wrapper_coverage_pkg
+# ** Error: wrapper_monitor.sv(24): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: wrapper_monitor.sv(26): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(28): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(28): Error in class extension specification.
+# -- Compiling package wrapper_env_pkg
+# ** Error: wrapper_monitor.sv(29): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package baudrate_env_pkg
+# ** Error: baudrate_Env.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) baudrate_Env.sv(8): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: baudrate_Env.sv(8): Error in class extension specification.
+# -- Importing package RX_env_pkg
+# ** Error: RX_Env.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) RX_Env.sv(8): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: RX_Env.sv(8): Error in class extension specification.
+# -- Importing package FIFO_env_pkg
+# ** Error: FIFO_Env.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) FIFO_Env.sv(8): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: FIFO_Env.sv(8): Error in class extension specification.
+# -- Importing package TX_env_pkg
+# ** Error: TX_Env.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) TX_Env.sv(8): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: TX_Env.sv(8): Error in class extension specification.
+# -- Importing package wrapper_agent_pkg
+# ** Error: wrapper_agent.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_agent.sv(10): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_agent.sv(10): Error in class extension specification.
+# -- Importing package wrapper_coverage_pkg
+# ** Error: wrapper_coverage.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_coverage.sv(6): near "uvm_component": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_coverage.sv(6): Error in class extension specification.
+# -- Importing package wrapper_scoreboard_pkg
+# ** Error: wrapper_scoreboard.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_scoreboard.sv(8): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_scoreboard.sv(8): Error in class extension specification.
+# ** Error: wrapper_monitor.sv(37): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(39): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(39): Error in class extension specification.
+# -- Compiling package wrapper_test_pkg
+# ** Error: wrapper_monitor.sv(40): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package wrapper_env_pkg
+# ** Error: wrapper_Env.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_Env.sv(12): near "uvm_env": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_Env.sv(12): Error in class extension specification.
+# -- Importing package wrapper_sequence_pkg
+# ** Error: wrapper_sequence.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) wrapper_sequence.sv(6): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_sequence.sv(6): Error in class extension specification.
+# ** Error: wrapper_monitor.sv(48): Cannot open `include file "uvm_macros.svh".
+# ** Error: (vlog-13069) wrapper_monitor.sv(50): near "uvm_test": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_monitor.sv(50): Error in class extension specification.
+# -- Compiling module wrapper_top
+# ** Error: wrapper_monitor.sv(51): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Importing package wrapper_test_pkg
+# ** Error: wrapper_test.sv(2): (vlog-13006) Could not find the package (uvm_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-2019) Recursive import of package FIFO_config_pkg found while importing package wrapper_test_pkg.
+# ** Error: (vlog-13069) wrapper_test.sv(12): near "uvm_test": syntax error, unexpected IDENTIFIER.
+# ** Error: wrapper_test.sv(12): Error in class extension specification.
+# ** Error: wrapper_monitor.sv(53): Cannot open `include file "uvm_macros.svh".
+# ** Error: wrapper_monitor.sv(55): Illegal use of 'automatic' for variable declaration (clk).
+# ** Error: wrapper_monitor.sv(144): (vlog-2730) Undefined variable: 'uvm_config_db'.
+# ** Error: (vlog-13069) wrapper_monitor.sv(144): near "#": syntax error, unexpected '#'.
+# ** Error: (vlog-13069) wrapper_sequencer.sv(37): near "(": syntax error, unexpected '(', expecting class.
+# End time: 20:48:27 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 329, Warnings: 3
+# ** Error: C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./run.do line 9
+# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -sv +define+SIM +cover=bcesf -f src_files.list"
+# 
+# <EOF>

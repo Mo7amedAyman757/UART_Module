@@ -48,6 +48,7 @@ module RX_FSM(
     // Falling edge detector
     reg rx_delay;
     wire start_detect;
+    
     always @(posedge clk or negedge areset_n)
     begin
     if(!areset_n) 

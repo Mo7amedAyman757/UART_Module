@@ -1,0 +1,1371 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /top/dut
+=== Design Unit: work.baudrate
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         0         1     0.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/top/dut/assert__tick_period
+                     baudrate.sv(35)                    0          0
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         5         4         1    80.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate.sv
+------------------------------------IF Branch------------------------------------
+    16                                     25001     Count coming in to IF
+    16              1                          1             if(!rst_n)
+    18              1                      25000             else if(en) begin
+                                         ***0***     All False Count
+Branch totals: 2 hits of 3 branches = 66.66%
+
+------------------------------------IF Branch------------------------------------
+    19                                     25000     Count coming in to IF
+    19              1                         76                 if(counter == FINAL_VAL-1)
+    21              1                      24924                 else 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /top/dut --
+
+  File baudrate.sv
+----------------Focused Condition View-------------------
+Line       19 Item    1  (counter == (325 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+              Input Term   Covered  Reason for no coverage   Hint
+             -----------  --------  -----------------------  --------------
+  (counter == (325 - 1))         Y
+
+     Rows:       Hits  FEC Target                Non-masking condition(s)      
+ ---------  ---------  --------------------      -------------------------     
+  Row   1:          1  (counter == (325 - 1))_0  -                             
+  Row   2:          1  (counter == (325 - 1))_1  -                             
+
+
+
+Directive Coverage:
+    Directives                       1         0         1     0.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/top/dut/cover__tick_period              baudrate Verilog  SVA  baudrate.sv(36)    0 ZERO      
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      1         1         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /top/dut --
+
+  File baudrate.sv
+----------------Focused Expression View-----------------
+Line       26 Item    1  (counter == (325 - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+              Input Term   Covered  Reason for no coverage   Hint
+             -----------  --------  -----------------------  --------------
+  (counter == (325 - 1))         Y
+
+     Rows:       Hits  FEC Target                Non-masking condition(s)      
+ ---------  ---------  --------------------      -------------------------     
+  Row   1:          1  (counter == (325 - 1))_0  -                             
+  Row   2:          1  (counter == (325 - 1))_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate.sv
+    1                                                module baudrate #(parameter  CLK_FREQ  = 50_000_000, 
+    2                                                                 parameter BAUD_RATE = 9600)
+    3                                                    (
+    4                                                    input bit clk,
+    5                                                    input bit rst_n,
+    6                                                    input bit en,
+    7                                                    output tick
+    8                                                );
+    9                                                
+    10                                                   localparam int FINAL_VAL = CLK_FREQ / (BAUD_RATE * 16); // number of clk to produce 1 tick 16 is for oversampling
+    11                                                   localparam int CNT_WIDTH = $clog2(FINAL_VAL);
+    12                                               
+    13                                                   bit [CNT_WIDTH-1:0] counter;
+    14                                               
+    15              1                      25001         always @(posedge clk or negedge rst_n) begin
+    16                                                       if(!rst_n)
+    17              1                          1                 counter <= 13'b0;
+    18                                                       else if(en) begin
+    19                                                           if(counter == FINAL_VAL-1)
+    20              1                         76                     counter <= 'b0; 
+    21                                                           else 
+    22              1                      24924                     counter <= counter + 1'b1;
+    23                                                       end
+    24                                                   end
+    25                                               
+    26              1                      25001         assign tick = (counter == FINAL_VAL-1);
+
+
+=================================================================================
+=== Instance: /top
+=== Design Unit: work.top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File top.sv
+    4                                                module top();
+    5                                                    
+    6                                                    bit clk;
+    7                                                
+    8                                                    initial begin
+    9               1                          1             forever #4 clk = ~clk;
+    9               2                      50003     
+    9               3                      50002     
+    10                                                   end
+    11                                               
+    12                                                   baudrate_if BR_vif(clk);
+    13                                               
+    14                                                   baudrate #(.CLK_FREQ(BR_vif.CLK_FREQ), .BAUD_RATE(BR_vif.BAUD_RATE)) dut(
+    15                                                       clk,
+    16                                                       BR_vif.rst_n,
+    17                                                       BR_vif.en,
+    18                                                       BR_vif.tick
+    19                                                   );
+    20                                               
+    21                                                   // module for assertions
+    22                                                   
+    23                                                   initial begin
+    24              1                          1             uvm_config_db#(virtual baudrate_if)::set(null,"uvm_test_top","BRATE_VIF",BR_vif);
+    25              1                          1             run_test("baudrate_test");
+
+
+=================================================================================
+=== Instance: /baudrate_seqitem_pkg
+=== Design Unit: work.baudrate_seqitem_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         2         8    20.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_seqitem_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_seqitem.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(baudrate_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                      25001     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(baudrate_seqitem)
+                                           25001     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(baudrate_seqitem)
+    6               4                    ***0***             `uvm_object_utils(baudrate_seqitem)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                      25001     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(baudrate_seqitem)
+                                           25001     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(baudrate_seqitem)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /baudrate_seqitem_pkg --
+
+  File baudrate_seqitem.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      13         3        10    23.07%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_seqitem_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_seqitem.sv
+    1                                                package baudrate_seqitem_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                
+    5                                                    class baudrate_seqitem extends uvm_sequence_item;
+    6               1                    ***0***             `uvm_object_utils(baudrate_seqitem)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                      25001     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                      25001     
+    6              10                    ***0***     
+    7                                                
+    8                                                        rand logic rst_n;
+    9                                                        rand logic en;
+    10                                                       logic tick;
+    11                                               
+    12                                                       function new(string name = "baudrate_seqitem");
+    13              1                      50006                 super.new(name);
+    14                                                       endfunction
+    15                                               
+    16                                                       function string convert2string();
+    17              1                    ***0***                 return $sformatf("%s, reset = 0b%0b, en = 0b%0b, tick = 0b%0b", super.convert2string(),rst_n, en, tick);
+    18                                                       endfunction
+    19                                               
+    20                                                       function string convert2string_stimulus();
+    21              1                    ***0***                 return $sformatf("reset = 0b%0b, en = 0b%0b",rst_n, en);
+
+
+=================================================================================
+=== Instance: /baudrate_sequence_pkg
+=== Design Unit: work.baudrate_sequence_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        20         4        16    20.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_sequence_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_sequence.sv
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               1                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               2                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               3                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+    7               4                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                          1     Count coming in to IF
+    7               5                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    7                                    ***0***     Count coming in to IF
+    7               6                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    26                                   ***0***     Count coming in to IF
+    26              1                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    26                                         1     Count coming in to IF
+    26              2                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    26                                   ***0***     Count coming in to IF
+    26              3                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+    26              4                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    26                                         1     Count coming in to IF
+    26              5                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    26                                   ***0***     Count coming in to IF
+    26              6                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         0         4     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /baudrate_sequence_pkg --
+
+  File baudrate_sequence.sv
+----------------Focused Condition View-------------------
+Line       7 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       7 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       26 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       26 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:          1  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      33        17        16    51.51%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_sequence_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_sequence.sv
+    1                                                package baudrate_sequence_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                    class baudrate_reset_sequence extends uvm_sequence#(baudrate_seqitem);
+    7               1                    ***0***             `uvm_object_utils(baudrate_reset_sequence)
+    7               2                    ***0***     
+    7               3                    ***0***     
+    7               4                    ***0***     
+    7               5                    ***0***     
+    7               6                          1     
+    7               7                    ***0***     
+    7               8                    ***0***     
+    7               9                          1     
+    7              10                    ***0***     
+    8                                                
+    9                                                        baudrate_seqitem seq_item;
+    10                                               
+    11                                                       function new(string name = "baudrate_reset_sequence");
+    12              1                          1                 super.new(name);
+    13                                                       endfunction
+    14                                               
+    15                                                       task body;
+    16              1                          1                 seq_item = baudrate_seqitem::type_id::create("seq_item");
+    17              1                          1                 start_item(seq_item);
+    18              1                          1                 seq_item.rst_n = 1'b0;
+    19              1                          1                 seq_item.en = 1'b0;
+    20              1                          1                 finish_item(seq_item);
+    21                                                       endtask
+    22                                               
+    23                                                   endclass
+    24                                               
+    25                                                   class baudrate_main_sequence extends uvm_sequence#(baudrate_seqitem);
+    26              1                    ***0***             `uvm_object_utils(baudrate_main_sequence)
+    26              2                    ***0***     
+    26              3                    ***0***     
+    26              4                    ***0***     
+    26              5                    ***0***     
+    26              6                          1     
+    26              7                    ***0***     
+    26              8                    ***0***     
+    26              9                          1     
+    26             10                    ***0***     
+    27                                               
+    28                                                       baudrate_seqitem seq_item;
+    29                                               
+    30                                                       function new(string name = "baudrate_main_sequence");
+    31              1                          1                 super.new(name);
+    32                                                       endfunction
+    33                                               
+    34                                                       task body;
+    35              1                          1                 seq_item = baudrate_seqitem::type_id::create("seq_item");
+    36              1                      25000                 repeat(25000) begin
+    37              1                      25000                     start_item(seq_item);
+    38              1                      25000                     seq_item.rst_n = 1'b1;
+    39              1                      25000                     seq_item.en = 1'b1;
+    40              1                      25000                     finish_item(seq_item);
+
+
+=================================================================================
+=== Instance: /baudrate_coverage_pkg
+=== Design Unit: work.baudrate_coverage_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          2        na        na        na
+            Covergroup Bins          4         4         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /baudrate_coverage_pkg/baudrate_coverage/BRate_cvg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rst_cvg                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                         1          1          -    Covered              
+        bin auto[1]                                     25000          1          -    Covered              
+    Coverpoint en_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                         1          1          -    Covered              
+        bin auto[1]                                     25000          1          -    Covered              
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        12         2    85.71%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_coverage_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_coverage.sv
+    1                                                package baudrate_coverage_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                    class baudrate_coverage extends uvm_component;
+    7               1                    ***0***             `uvm_component_utils(baudrate_coverage)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        baudrate_seqitem cov_seqitem;
+    10                                                       uvm_analysis_port #(baudrate_seqitem) cov_export;
+    11                                                       uvm_tlm_analysis_fifo #(baudrate_seqitem) cov_fifo;
+    12                                               
+    13                                                       // covergroup
+    14                                                       covergroup BRate_cvg;
+    15                                                           rst_cvg: coverpoint cov_seqitem.rst_n;
+    16                                               
+    17                                                           en_cvg: coverpoint cov_seqitem.rst_n;
+    18                                                       endgroup
+    19                                                       function new(string name = "baudrate_coverage", uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21              1                          1                 BRate_cvg = new();
+    22                                                       endfunction
+    23                                               
+    24                                                       function void build_phase(uvm_phase phase);
+    25              1                          1                 super.build_phase(phase);
+    26              1                          1                 cov_export = new("cov_export",this);
+    27              1                          1                 cov_fifo = new("cov_fifo",this);
+    28                                                       endfunction
+    29                                               
+    30                                                       function void connect_phase(uvm_phase phase);
+    31              1                          1                 super.connect_phase(phase);
+    32              1                          1                 cov_export.connect(cov_fifo.analysis_export);
+    33                                                       endfunction
+    34                                               
+    35                                                       task run_phase(uvm_phase phase);
+    36              1                          1                 super.run_phase(phase);
+    37              1                          1                 forever begin
+    38              1                      25002                     cov_fifo.get(cov_seqitem);
+    39              1                      25001                     BRate_cvg.sample();
+
+
+=================================================================================
+=== Instance: /baudrate_scoreboard_pkg
+=== Design Unit: work.baudrate_scoreboard_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        11         6         5    54.54%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_scoreboard_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_scoreboard.sv
+------------------------------------IF Branch------------------------------------
+    38                                     25001     Count coming in to IF
+    38              1                    ***0***                     if(sb_seqitem.tick !== sb_seqitem.tick) begin
+    41              1                      25001                     end else begin
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                   ***0***     Count coming in to IF
+    39              1                    ***0***                         `uvm_error("SCOREBOARD", $sformatf("Tick mismatch: DUT tick = %0b, Reference tick = %0b", sb_seqitem.tick, sb_seqitem.tick))
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                     25001     Count coming in to IF
+    48              1                          1                 if(!baudrateseqitem.rst_n)
+    50              1                      25000                 else if(baudrateseqitem.en) begin
+                                         ***0***     All False Count
+Branch totals: 2 hits of 3 branches = 66.66%
+
+------------------------------------IF Branch------------------------------------
+    51                                     25000     Count coming in to IF
+    51              1                         76                     if(ref_counter == FINAL_VAL)
+    53              1                      24924                     else 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    61                                         1     Count coming in to IF
+    61              1                          1                 `uvm_info("SCOREBOARD", $sformatf("Correct Count: %0d, Error Count: %0d", correct_count, error_count), UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         1         1    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /baudrate_scoreboard_pkg --
+
+  File baudrate_scoreboard.sv
+----------------Focused Condition View-------------------
+Line       38 Item    1  (this.sb_seqitem.tick !== this.sb_seqitem.tick)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                                       Input Term   Covered  Reason for no coverage   Hint
+                                      -----------  --------  -----------------------  --------------
+  (this.sb_seqitem.tick !== this.sb_seqitem.tick)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target                                         Non-masking condition(s)      
+ ---------  ---------  --------------------                               -------------------------     
+  Row   1:          1  (this.sb_seqitem.tick !== this.sb_seqitem.tick)_0  -                             
+  Row   2:    ***0***  (this.sb_seqitem.tick !== this.sb_seqitem.tick)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       51 Item    1  (this.ref_counter == this.FINAL_VAL)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+  (this.ref_counter == this.FINAL_VAL)         Y
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:          1  (this.ref_counter == this.FINAL_VAL)_0  -                             
+  Row   2:          1  (this.ref_counter == this.FINAL_VAL)_1  -                             
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      1         1         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /baudrate_scoreboard_pkg --
+
+  File baudrate_scoreboard.sv
+----------------Focused Expression View-----------------
+Line       56 Item    1  (this.ref_counter == this.FINAL_VAL)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+  (this.ref_counter == this.FINAL_VAL)         Y
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:          1  (this.ref_counter == this.FINAL_VAL)_0  -                             
+  Row   2:          1  (this.ref_counter == this.FINAL_VAL)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      23        19         4    82.60%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_scoreboard_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_scoreboard.sv
+    1                                                package baudrate_scoreboard_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                    class baudrate_scoreboard extends uvm_scoreboard;
+    7               1                    ***0***             `uvm_component_utils(baudrate_scoreboard)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        baudrate_seqitem sb_seqitem;
+    10                                                       uvm_analysis_port #(baudrate_seqitem) sb_export;
+    11                                                       uvm_tlm_analysis_fifo #(baudrate_seqitem) sb_fifo;
+    12                                               
+    13                                                       int correct_count, error_count;
+    14                                               
+    15              1                          1             int FINAL_VAL = 13'd324; // 50M/9600 * 16
+    16                                                       logic [13:0] ref_counter;
+    17                                               
+    18                                                       function new(string name = "baudrate_scoreboard", uvm_component parent = null);
+    19              1                          1                 super.new(name,parent);
+    20                                                       endfunction
+    21                                               
+    22                                                       function void build_phase(uvm_phase phase);
+    23              1                          1                 super.build_phase(phase);
+    24              1                          1                 sb_export = new("sb_export",this);
+    25              1                          1                 sb_fifo = new("sb_fifo",this);
+    26                                                       endfunction
+    27                                               
+    28                                                       function void connect_phase(uvm_phase phase);
+    29              1                          1                 super.connect_phase(phase);
+    30              1                          1                 sb_export.connect(sb_fifo.analysis_export);
+    31                                                       endfunction
+    32                                               
+    33                                                       task run_phase(uvm_phase phase);
+    34              1                          1                 super.run_phase(phase);
+    35              1                          1                 forever begin
+    36              1                      25002                     sb_fifo.get(sb_seqitem);
+    37              1                      25001                     ref_model(sb_seqitem);
+    38                                                               if(sb_seqitem.tick !== sb_seqitem.tick) begin
+    39              1                    ***0***                         `uvm_error("SCOREBOARD", $sformatf("Tick mismatch: DUT tick = %0b, Reference tick = %0b", sb_seqitem.tick, sb_seqitem.tick))
+    40              1                    ***0***                         error_count++;
+    41                                                               end else begin
+    42              1                      25001                         correct_count++;
+    43                                                               end
+    44                                                           end
+    45                                                       endtask
+    46                                                       
+    47                                                       task ref_model(baudrate_seqitem baudrateseqitem);
+    48                                                           if(!baudrateseqitem.rst_n)
+    49              1                          1                     ref_counter <= 13'b0;
+    50                                                           else if(baudrateseqitem.en) begin
+    51                                                               if(ref_counter == FINAL_VAL)
+    52              1                         76                         ref_counter <= 'b0; 
+    53                                                               else 
+    54              1                      24924                         ref_counter <= ref_counter + 1'b1;
+    55                                                           end
+    56              1                      25001                 baudrateseqitem.tick = (ref_counter == FINAL_VAL);
+    57                                                       endtask
+    58                                               
+    59                                                       function void report_phase(uvm_phase phase);
+    60              1                          1                 super.report_phase(phase);
+    61              1                          1                 `uvm_info("SCOREBOARD", $sformatf("Correct Count: %0d, Error Count: %0d", correct_count, error_count), UVM_LOW)
+
+
+=================================================================================
+=== Instance: /baudrate_config_pkg
+=== Design Unit: work.baudrate_config_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         0        10     0.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_config_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_config.sv
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               1                    ***0***             `uvm_object_utils(baudrate_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               2                    ***0***             `uvm_object_utils(baudrate_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               3                    ***0***             `uvm_object_utils(baudrate_config)
+    6               4                    ***0***             `uvm_object_utils(baudrate_config)
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               5                    ***0***             `uvm_object_utils(baudrate_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    6                                    ***0***     Count coming in to IF
+    6               6                    ***0***             `uvm_object_utils(baudrate_config)
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         0         2     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /baudrate_config_pkg --
+
+  File baudrate_config.sv
+----------------Focused Condition View-------------------
+Line       6 Item    1  (name != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+  (name != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (name != 0)_0         -                             
+  Row   2:    ***0***  (name != 0)_1         -                             
+
+----------------Focused Condition View-------------------
+Line       6 Item    2  (tmp_data__ != null)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (tmp_data__ != null)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:    ***0***  (tmp_data__ != null)_0  -                             
+  Row   2:    ***0***  (tmp_data__ != null)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11         1        10     9.09%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_config_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_config.sv
+    1                                                package baudrate_config_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                
+    5                                                    class baudrate_config extends uvm_object;
+    6               1                    ***0***             `uvm_object_utils(baudrate_config)
+    6               2                    ***0***     
+    6               3                    ***0***     
+    6               4                    ***0***     
+    6               5                    ***0***     
+    6               6                    ***0***     
+    6               7                    ***0***     
+    6               8                    ***0***     
+    6               9                    ***0***     
+    6              10                    ***0***     
+    7                                                
+    8                                                        virtual baudrate_if BRate_vif;
+    9                                                
+    10                                                       uvm_active_passive_enum is_active;
+    11                                               
+    12                                                       function new(string name = "baudrate_config");
+    13              1                          1                 super.new(name ); 
+
+
+=================================================================================
+=== Instance: /baudrate_sequencer_pkg
+=== Design Unit: work.baudrate_sequencer_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         2         2    50.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_sequencer_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_sequencer.sv
+    1                                                package baudrate_sequencer_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                    class baudrate_sequencer extends uvm_sequencer#(baudrate_seqitem);
+    7               1                    ***0***             `uvm_component_utils(baudrate_sequencer)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                
+    9                                                        function new(string name = "baudrate_sequencer", uvm_component parent = null);
+    10              1                          1                 super.new(name,parent);
+
+
+=================================================================================
+=== Instance: /baudrate_monitor_pkg
+=== Design Unit: work.baudrate_monitor_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_monitor_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_monitor.sv
+------------------------------------IF Branch------------------------------------
+    30                                     25001     Count coming in to IF
+    30              1                    ***0***                     `uvm_info("run_phase",mon_seqitem.convert2string_stimulus(),UVM_HIGH)
+                                           25001     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        11         3    78.57%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_monitor_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_monitor.sv
+    1                                                package baudrate_monitor_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                    class baudrate_monitor extends uvm_monitor;
+    7               1                    ***0***             `uvm_component_utils(baudrate_monitor)
+    7               2                    ***0***     
+    7               3                          2     
+    8                                                        
+    9                                                        virtual baudrate_if mon_if;
+    10                                                       baudrate_seqitem mon_seqitem;
+    11                                                       uvm_analysis_port#(baudrate_seqitem) mon_ap;
+    12                                               
+    13                                                       function new(string name = "baudrate_monitor",  uvm_component parent = null);
+    14              1                          1                 super.new(name,parent);
+    15                                                       endfunction //new()
+    16                                               
+    17                                                       function void build_phase(uvm_phase phase);
+    18              1                          1                 super.build_phase(phase);
+    19              1                          1                 mon_ap = new("mon_ap",this);
+    20                                                       endfunction
+    21                                               
+    22                                                       task run_phase(uvm_phase phase);
+    23              1                          1                 super.run_phase(phase);
+    24              1                          1                 forever begin
+    25              1                      25002                     mon_seqitem = baudrate_seqitem::type_id::create("mon_seqitem");
+    26              1                      25002                     @(negedge mon_if.clk);
+    27              1                      25001                     mon_seqitem.rst_n = mon_if.rst_n;
+    28              1                      25001                     mon_seqitem.en = mon_if.en;
+    29              1                      25001                     mon_ap.write(mon_seqitem);
+    30              1                    ***0***                     `uvm_info("run_phase",mon_seqitem.convert2string_stimulus(),UVM_HIGH)
+
+
+=================================================================================
+=== Instance: /baudrate_driver_pkg
+=== Design Unit: work.baudrate_driver_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_driver_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_driver.sv
+------------------------------------IF Branch------------------------------------
+    26                                     25001     Count coming in to IF
+    26              1                    ***0***                     `uvm_info("run_phase",drv_seqitem.convert2string_stimulus(),UVM_HIGH)
+                                           25001     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      13        10         3    76.92%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_driver_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_driver.sv
+    1                                                package baudrate_driver_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_seqitem_pkg::*;
+    5                                                
+    6                                                
+    7                                                    class baudrate_driver extends uvm_driver#(baudrate_seqitem);
+    8               1                    ***0***             `uvm_component_utils(baudrate_driver)
+    8               2                    ***0***     
+    8               3                          2     
+    9                                                        
+    10                                                       virtual baudrate_if drv_if;
+    11                                                       baudrate_seqitem drv_seqitem;
+    12                                               
+    13                                                       function new(string name = "baudrate_driver",  uvm_component parent = null);
+    14              1                          1                 super.new(name,parent);
+    15                                                       endfunction //new()
+    16                                               
+    17                                                       task run_phase(uvm_phase phase);
+    18              1                          1                 super.run_phase(phase);
+    19              1                          1                 forever begin
+    20              1                      25002                     drv_seqitem = baudrate_seqitem::type_id::create("drv_seqitem");
+    21              1                      25002                     seq_item_port.get_next_item(drv_seqitem);
+    22              1                      25001                     drv_if.rst_n = drv_seqitem.rst_n;
+    23              1                      25001                     drv_if.en = drv_seqitem.en;
+    24              1                      25001                     @(negedge drv_if.clk);
+    25              1                      25001                     seq_item_port.item_done();
+    26              1                    ***0***                     `uvm_info("run_phase",drv_seqitem.convert2string_stimulus(),UVM_HIGH)
+
+
+=================================================================================
+=== Instance: /baudrate_agent_pkg
+=== Design Unit: work.baudrate_agent_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         1         3    25.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_agent_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_agent.sv
+------------------------------------IF Branch------------------------------------
+    26                                         1     Count coming in to IF
+    26              1                    ***0***                 if(!uvm_config_db#(baudrate_config)::get(this,"*","BRATE_CFG",brate_cfg))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    27                                   ***0***     Count coming in to IF
+    27              1                    ***0***                     `uvm_fatal("AGENT--> build_phase", "Failed to get config from config_db")
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      15        12         3    80.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_agent_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_agent.sv
+    1                                                package baudrate_agent_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_driver_pkg::*;
+    5                                                import baudrate_monitor_pkg::*;
+    6                                                import baudrate_sequencer_pkg::*;
+    7                                                import baudrate_seqitem_pkg::*;
+    8                                                import baudrate_config_pkg::*;
+    9                                                
+    10                                                   class baudrate_agent extends uvm_agent;
+    11              1                    ***0***             `uvm_component_utils(baudrate_agent)
+    11              2                    ***0***     
+    11              3                          2     
+    12                                                       
+    13                                                       baudrate_driver drv;// drv
+    14                                                       baudrate_monitor mon;// mon
+    15                                                       baudrate_sequencer sqr;// sequencer
+    16                                                       uvm_analysis_port #(baudrate_seqitem) agt_ap;// agent analysis port
+    17                                                       baudrate_config brate_cfg;// config
+    18                                               
+    19                                                       function new(string name = "baudrate_agent",  uvm_component parent = null);
+    20              1                          1                 super.new(name,parent);
+    21                                                       endfunction //new()
+    22                                               
+    23                                                       function void build_phase(uvm_phase phase);
+    24              1                          1                 super.build_phase(phase);
+    25                                                           // get config from config_db
+    26                                                           if(!uvm_config_db#(baudrate_config)::get(this,"*","BRATE_CFG",brate_cfg))
+    27              1                    ***0***                     `uvm_fatal("AGENT--> build_phase", "Failed to get config from config_db")
+    28                                               
+    29              1                          1                 drv = baudrate_driver::type_id::create("drv",this);
+    30              1                          1                 mon = baudrate_monitor::type_id::create("mon",this);
+    31              1                          1                 sqr = baudrate_sequencer::type_id::create("sqr",this);
+    32              1                          1                 agt_ap = new("agt_ap",this);
+    33                                                       endfunction
+    34                                               
+    35                                                       function void connect_phase(uvm_phase phase);
+    36              1                          1                 super.connect_phase(phase);
+    37              1                          1                 drv.drv_if = brate_cfg.BRate_vif;
+    38              1                          1                 mon.mon_if = brate_cfg.BRate_vif;
+    39              1                          1                 drv.seq_item_port.connect(sqr.seq_item_export);
+    40              1                          1                 mon.mon_ap.connect(agt_ap);
+
+
+=================================================================================
+=== Instance: /baudrate_env_pkg
+=== Design Unit: work.baudrate_env_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11         9         2    81.81%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_env_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_env.sv
+    1                                                package baudrate_env_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_agent_pkg::*;
+    5                                                import baudrate_scoreboard_pkg::*;
+    6                                                import baudrate_coverage_pkg::*;
+    7                                                
+    8                                                    class baudrate_env extends uvm_env;
+    9               1                    ***0***             `uvm_component_utils(baudrate_env)
+    9               2                    ***0***     
+    9               3                          2     
+    10                                               
+    11                                                       baudrate_scoreboard sb;
+    12                                                       baudrate_coverage cov;
+    13                                                       baudrate_agent agt;
+    14                                               
+    15                                                      function new(string name = "baudrate_env",  uvm_component parent = null);
+    16              1                          1                 super.new(name,parent);
+    17                                                       endfunction //new()
+    18                                               
+    19                                                       function void build_phase(uvm_phase phase);
+    20              1                          1                 super.build_phase(phase);
+    21              1                          1                 sb = baudrate_scoreboard::type_id::create("sb",this);
+    22              1                          1                 cov = baudrate_coverage::type_id::create("cov",this);
+    23              1                          1                 agt = baudrate_agent::type_id::create("agt",this);
+    24                                                       endfunction
+    25                                               
+    26                                                       function void connect_phase(uvm_phase phase);
+    27              1                          1                 super.connect_phase(phase);
+    28              1                          1                 agt.agt_ap.connect(sb.sb_export);
+    29              1                          1                 agt.agt_ap.connect(cov.cov_export);
+
+
+=================================================================================
+=== Instance: /baudrate_test_pkg
+=== Design Unit: work.baudrate_test_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        12         5         7    41.66%
+
+================================Branch Details================================
+
+Branch Coverage for instance /baudrate_test_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_test.sv
+------------------------------------IF Branch------------------------------------
+    29                                         1     Count coming in to IF
+    29              1                    ***0***                 if(!uvm_config_db#(virtual baudrate_if)::get(this,"","BRATE_VIF",brate_cfg.BRate_vif))
+                                               1     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                   ***0***     Count coming in to IF
+    30              1                    ***0***                     `uvm_fatal("TEST--> build_phase","unable to get the virtual interface from configuration");
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    40                                         1     Count coming in to IF
+    40              1                          1                 `uvm_info("TEST--> run_phase","RESET asserted", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                         1     Count coming in to IF
+    42              1                          1                 `uvm_info("TEST--> run_phase","RESET deasserted", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    44                                         1     Count coming in to IF
+    44              1                          1                 `uvm_info("TEST--> run_phase","Stimulus Generation started", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                         1     Count coming in to IF
+    46              1                          1                 `uvm_info("TEST--> run_phase","Stimulus Generation ended", UVM_LOW)
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      20        17         3    85.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /baudrate_test_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File baudrate_test.sv
+    1                                                package baudrate_test_pkg;
+    2                                                import uvm_pkg::*;
+    3                                                `include "uvm_macros.svh"
+    4                                                import baudrate_env_pkg::*;
+    5                                                import baudrate_config_pkg::*;
+    6                                                import baudrate_sequence_pkg::*;
+    7                                                
+    8                                                    class baudrate_test extends uvm_test;
+    9               1                    ***0***             `uvm_component_utils(baudrate_test)
+    9               2                    ***0***     
+    9               3                          4     
+    10                                               
+    11                                                       virtual baudrate_if brate_vif;
+    12                                                       baudrate_env env;// env
+    13                                                       baudrate_config brate_cfg;// cfg
+    14                                                       baudrate_reset_sequence rst_seq; // rst_seq
+    15                                                       baudrate_main_sequence main_seq; // main_seq
+    16                                               
+    17                                                      function new(string name = "baudrate_test",  uvm_component parent = null);
+    18              1                          1                 super.new(name,parent);
+    19                                                       endfunction //new()
+    20                                               
+    21                                                       function void build_phase(uvm_phase phase);
+    22              1                          1                 super.build_phase(phase);
+    23                                                           
+    24              1                          1                 env = baudrate_env::type_id::create("env",this);
+    25              1                          1                 brate_cfg = baudrate_config::type_id::create("brate_cfg");
+    26              1                          1                 rst_seq = baudrate_reset_sequence::type_id::create("rst_seq");
+    27              1                          1                 main_seq = baudrate_main_sequence::type_id::create("main_seq");
+    28                                               
+    29                                                           if(!uvm_config_db#(virtual baudrate_if)::get(this,"","BRATE_VIF",brate_cfg.BRate_vif))
+    30              1                    ***0***                     `uvm_fatal("TEST--> build_phase","unable to get the virtual interface from configuration");
+    31                                               
+    32              1                          1                 uvm_config_db#(baudrate_config)::set(this,"*","BRATE_CFG",brate_cfg);
+    33                                                       endfunction
+    34                                               
+    35                                                       task run_phase(uvm_phase phase);
+    36              1                          1                 super.run_phase(phase);
+    37                                               
+    38              1                          1                 phase.raise_objection(this);  
+    39                                               
+    40              1                          1                 `uvm_info("TEST--> run_phase","RESET asserted", UVM_LOW)
+    41              1                          1                 rst_seq.start(env.agt.sqr);
+    42              1                          1                 `uvm_info("TEST--> run_phase","RESET deasserted", UVM_LOW)
+    43                                               
+    44              1                          1                 `uvm_info("TEST--> run_phase","Stimulus Generation started", UVM_LOW)
+    45              1                          1                 main_seq.start(env.agt.sqr);
+    46              1                          1                 `uvm_info("TEST--> run_phase","Stimulus Generation ended", UVM_LOW)
+    47                                               
+    48              1                          1                 phase.drop_objection(this);     
+
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /baudrate_coverage_pkg/baudrate_coverage/BRate_cvg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rst_cvg                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                         1          1          -    Covered              
+        bin auto[1]                                     25000          1          -    Covered              
+    Coverpoint en_cvg                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                         1          1          -    Covered              
+        bin auto[1]                                     25000          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/top/dut/cover__tick_period              baudrate Verilog  SVA  baudrate.sv(36)    0 ZERO      
+
+TOTAL DIRECTIVE COVERAGE: 0.00%  COVERS: 1
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/top/dut/assert__tick_period
+                     baudrate.sv(35)                    0          0
+
+Total Coverage By Instance (filtered view): 45.38%
+

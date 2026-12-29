@@ -1,0 +1,1614 @@
+{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package baudrate_env_pkg
+-- Importing package baudrate_agent_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+-- Importing package baudrate_scoreboard_pkg
+-- Importing package baudrate_coverage_pkg
+-- Importing package RX_env_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+-- Importing package FIFO_env_pkg
+-- Importing package FIFO_agent_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+-- Importing package FIFO_scoreboard_pkg
+-- Importing package FIFO_coverage_pkg
+-- Importing package TX_env_pkg
+-- Importing package TX_coverage_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_scoreboard_pkg
+-- Importing package TX_agent_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+-- Importing package wrapper_agent_pkg
+-- Importing package wrapper_driver_pkg
+-- Importing package wrapper_seqitem_pkg
+-- Importing package wrapper_sequencer_pkg
+-- Importing package wrapper_monitor_pkg
+-- Importing package wrapper_config_pkg
+-- Importing package wrapper_coverage_pkg
+-- Importing package wrapper_scoreboard_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv(10): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:28 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv 
+-- Compiling package FIFO_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:28 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:42 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv 
+-- Compiling package FIFO_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:42 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:36 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv 
+-- Compiling package TX_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv(21): (vlog-2643) Unterminated string literal continues onto next line.
+
+Top level modules:
+	--none--
+End time: 16:09:36 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:25 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv 
+-- Compiling package baudrate_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:25 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:39 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv 
+-- Compiling package wrapper_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:39 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:33 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv 
+-- Compiling package RX_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:34 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_if.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:39 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_if.sv 
+-- Compiling interface wrapper_if
+
+Top level modules:
+	--none--
+End time: 16:09:39 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:28 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv 
+-- Compiling package FIFO_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:29 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:26 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv 
+-- Compiling package baudrate_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:26 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:40 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv 
+-- Compiling package wrapper_test_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:41 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/uart_wrapper.v}} {1 {vlog -work work -vopt {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/uart_wrapper.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:37 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/uart_wrapper.v 
+-- Compiling module uart_wrapper
+
+Top level modules:
+	uart_wrapper
+End time: 16:09:37 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo.v} {1 {vlog -work work -vopt -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fifo
+
+Top level modules:
+	fifo
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:27 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv 
+-- Compiling package baudrate_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:27 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:29 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv 
+-- Compiling package FIFO_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:29 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:26 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv 
+-- Compiling package baudrate_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:26 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:36 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv 
+-- Compiling package TX_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:37 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_coverage_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_scoreboard_pkg
+-- Importing package TX_agent_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:30 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv 
+-- Compiling package FIFO_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:31 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_if.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:26 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_if.sv 
+-- Compiling interface baudrate_if
+
+Top level modules:
+	--none--
+End time: 16:09:26 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:37 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv 
+-- Compiling package wrapper_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:37 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:34 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv 
+-- Compiling package TX_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:35 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv} {0 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv(50): (vlog-2730) Undefined variable: 'rx_delay'.
+
+} {6.0 7.0} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:41 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv 
+-- Compiling package baudrate_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_agent_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+-- Importing package baudrate_scoreboard_pkg
+-- Importing package baudrate_coverage_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:42 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:38 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv 
+-- Compiling package wrapper_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:39 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface TX_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:41 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv 
+-- Compiling module wrapper_top
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	wrapper_top
+End time: 16:09:41 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:42 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv 
+-- Compiling package FIFO_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_agent_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+-- Importing package FIFO_scoreboard_pkg
+-- Importing package FIFO_coverage_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:42 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:32 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv 
+-- Compiling package RX_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:33 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface baudrate_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:26 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv 
+-- Compiling package baudrate_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:27 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:36 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv 
+-- Compiling package TX_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:36 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_if.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:32 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_if.sv 
+-- Compiling interface RX_if
+
+Top level modules:
+	--none--
+End time: 16:09:32 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo.v}} {1 {vlog -work work -vopt {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:27 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo.v 
+-- Compiling module fifo
+
+Top level modules:
+	fifo
+End time: 16:09:27 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_if.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:35 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_if.sv 
+-- Compiling interface TX_if
+
+Top level modules:
+	--none--
+End time: 16:09:35 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:30 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv 
+-- Compiling package FIFO_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv(22): (vlog-2643) Unterminated string literal continues onto next line.
+
+Top level modules:
+	--none--
+End time: 16:09:30 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:24 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv 
+-- Compiling package baudrate_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:25 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_fsm.v}} {1 {vlog -work work -vopt {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_fsm.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:35 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_fsm.v 
+-- Compiling module TX_fsm
+
+Top level modules:
+	TX_fsm
+End time: 16:09:35 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_driver_pkg
+-- Importing package wrapper_seqitem_pkg
+-- Importing package wrapper_sequencer_pkg
+-- Importing package wrapper_monitor_pkg
+-- Importing package wrapper_config_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_agent.sv(8): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface wrapper_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface RX_if
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:32 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv 
+-- Compiling package RX_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:32 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_seqitem.sv(22): (vlog-2643) Unterminated string literal continues onto next line.
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:25 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv 
+-- Compiling package baudrate_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:25 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:30 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv 
+-- Compiling package FIFO_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:30 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate.v} {1 {vlog -work work -vopt -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module baudrate
+
+Top level modules:
+	baudrate
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:31 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv 
+-- Compiling package RX_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:31 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:28 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv 
+-- Compiling package FIFO_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:28 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_test_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_env_pkg
+-- Importing package baudrate_env_pkg
+-- Importing package baudrate_agent_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+-- Importing package baudrate_scoreboard_pkg
+-- Importing package baudrate_coverage_pkg
+-- Importing package RX_env_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+-- Importing package FIFO_env_pkg
+-- Importing package FIFO_agent_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+-- Importing package FIFO_scoreboard_pkg
+-- Importing package FIFO_coverage_pkg
+-- Importing package TX_env_pkg
+-- Importing package TX_coverage_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_scoreboard_pkg
+-- Importing package TX_agent_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+-- Importing package wrapper_agent_pkg
+-- Importing package wrapper_driver_pkg
+-- Importing package wrapper_seqitem_pkg
+-- Importing package wrapper_sequencer_pkg
+-- Importing package wrapper_monitor_pkg
+-- Importing package wrapper_config_pkg
+-- Importing package wrapper_coverage_pkg
+-- Importing package wrapper_scoreboard_pkg
+-- Importing package wrapper_sequence_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_test.sv(10): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:39 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv 
+-- Compiling package wrapper_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:39 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv}} {0 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:46 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv 
+-- Compiling package wrapper_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Error (suppressible): D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(6): (vlog-13071) Illegal parameter specification for non-parameterized class type 'uvm_sequence_item'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(6): (vlog-2730) Undefined variable: 'data_seqitem'.
+** Error (suppressible): D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(24): (vlog-13071) Illegal parameter specification for non-parameterized class type 'uvm_sequence_item'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(24): (vlog-2730) Undefined variable: 'data_seqitem'.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): (vlog-2730) Undefined variable: 'wrapper_TX_sequence'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): (vlog-2730) Undefined variable: 'tmp'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): Illegal declaration after the statement near line '25'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(25): near "end": syntax error, unexpected end.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(30): Illegal declaration after the statement near line '27'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(31): 'super.new()' call can be made only from within a class constructor.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(36): (vlog-2730) Undefined variable: 'seqitem'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(35): (vlog-2730) Undefined variable: 'patterns'.
+** Error (suppressible): D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(45): (vlog-13071) Illegal parameter specification for non-parameterized class type 'uvm_sequence_item'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(45): (vlog-2730) Undefined variable: 'data_seqitem'.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): (vlog-2730) Undefined variable: 'wrapper_TX_sequence'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): (vlog-2730) Undefined variable: 'tmp'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): Illegal declaration after the statement near line '46'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(46): near "end": syntax error, unexpected end.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(51): Illegal declaration after the statement near line '48'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(52): 'super.new()' call can be made only from within a class constructor.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(57): (vlog-2730) Undefined variable: 'seqitem'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(56): (vlog-2730) Undefined variable: 'patterns'.
+** Error (suppressible): D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(66): (vlog-13071) Illegal parameter specification for non-parameterized class type 'uvm_sequence_item'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(66): (vlog-2730) Undefined variable: 'data_seqitem'.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): (vlog-2730) Undefined variable: 'wrapper_TX_sequence'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): (vlog-2730) Undefined variable: 'tmp'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): Illegal declaration after the statement near line '67'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(67): near "end": syntax error, unexpected end.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(75): 'super.new()' call can be made only from within a class constructor.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(79): (vlog-2730) Undefined variable: 'num_frames'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequence.sv(80): (vlog-2730) Undefined variable: 'seqitem'.
+End time: 16:09:46 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {10.0 11.0 12.0 14.0 15.0 16.0 17.0 18.0 19.0 20.0 21.0 22.0 23.0 24.0 25.0 29.0 30.0 32.0 33.0 34.0 35.0 36.0 37.0 38.0 39.0 40.0 41.0 42.0 43.0 47.0 48.0 50.0 51.0 52.0 53.0 54.0 55.0 56.0 57.0 58.0 59.0 60.0 61.0 64.0} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:34 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv 
+-- Compiling package TX_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:34 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:43 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv 
+-- Compiling package TX_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:43 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:42 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv 
+-- Compiling package RX_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:43 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:33 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv 
+-- Compiling package RX_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:33 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:38 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv 
+-- Compiling package wrapper_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:38 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:31 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv 
+-- Compiling package RX_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:32 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:31 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv 
+-- Compiling package RX_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:31 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:35 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv 
+-- Compiling package TX_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:35 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:29 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv 
+-- Compiling package FIFO_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:30 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_agent_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+-- Importing package baudrate_scoreboard_pkg
+-- Importing package baudrate_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:33 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv 
+-- Compiling package RX_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:33 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_if.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:29 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_if.sv 
+-- Compiling interface fifo_if
+
+Top level modules:
+	--none--
+End time: 16:09:29 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module wrapper_top
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_test_pkg
+-- Importing package wrapper_env_pkg
+-- Importing package baudrate_env_pkg
+-- Importing package baudrate_agent_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+-- Importing package baudrate_scoreboard_pkg
+-- Importing package baudrate_coverage_pkg
+-- Importing package RX_env_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+-- Importing package FIFO_env_pkg
+-- Importing package FIFO_agent_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+-- Importing package FIFO_scoreboard_pkg
+-- Importing package FIFO_coverage_pkg
+-- Importing package TX_env_pkg
+-- Importing package TX_coverage_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_scoreboard_pkg
+-- Importing package TX_agent_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+-- Importing package wrapper_agent_pkg
+-- Importing package wrapper_driver_pkg
+-- Importing package wrapper_seqitem_pkg
+-- Importing package wrapper_sequencer_pkg
+-- Importing package wrapper_monitor_pkg
+-- Importing package wrapper_config_pkg
+-- Importing package wrapper_coverage_pkg
+-- Importing package wrapper_scoreboard_pkg
+-- Importing package wrapper_sequence_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_top.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	wrapper_top
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:35 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv 
+-- Compiling package TX_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_monitor.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:36 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+-- Importing package wrapper_config_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_scoreboard.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_agent_pkg
+-- Importing package FIFO_sequencer_pkg
+-- Importing package FIFO_seqitem_pkg
+-- Importing package FIFO_driver_pkg
+-- Importing package FIFO_monitor_pkg
+-- Importing package FIFO_config_pkg
+-- Importing package FIFO_scoreboard_pkg
+-- Importing package FIFO_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate.v}} {1 {vlog -work work -vopt {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:24 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate.v 
+-- Compiling module baudrate
+
+Top level modules:
+	baudrate
+End time: 16:09:24 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv}} {0 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:45 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv 
+-- Compiling package wrapper_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): (vlog-2730) Undefined variable: 'wrapper_seqitem'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): (vlog-2730) Undefined variable: 'tmp'.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): Illegal declaration after the statement near line '6'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: (vlog-13069) ** while parsing macro expansion: 'uvm_object_utils' starting at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6)
+** at D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(6): near "end": syntax error, unexpected end.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(11): 'super.new()' call can be made only from within a class constructor.
+End time: 16:09:46 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {8.0 9.0 10.0 11.0 12.0 13.0 14.0 15.0 16.0 17.0 18.0 19.0 20.0 21.0} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:37 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv 
+-- Compiling package TX_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:37 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_fsm.v} {1 {vlog -work work -vopt -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_fsm.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module TX_fsm
+
+Top level modules:
+	TX_fsm
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package FIFO_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package FIFO_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:42 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv 
+-- Compiling package RX_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:42 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:39 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv 
+-- Compiling package wrapper_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv(31): (vlog-2643) Unterminated string literal continues onto next line.
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_seqitem.sv(41): (vlog-2643) Unterminated string literal continues onto next line.
+
+Top level modules:
+	--none--
+End time: 16:09:40 on Dec 25,2026, Elapsed time: 0:00:01
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/uart_wrapper.v} {1 {vlog -work work -vopt -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/uart_wrapper.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module uart_wrapper
+
+Top level modules:
+	uart_wrapper
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/fifo_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface fifo_if
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv}} {0 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:46 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv 
+-- Compiling package wrapper_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Error (suppressible): D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv(6): (vlog-13071) Illegal parameter specification for non-parameterized class type 'uvm_sequence_item'.
+** Error: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_sequencer.sv(6): (vlog-2730) Undefined variable: 'data_seqitem'.
+End time: 16:09:46 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {10.0 11.0} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package TX_seqitem_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_seqitem.sv(22): (vlog-2643) Unterminated string literal continues onto next line.
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:43 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv 
+-- Compiling package TX_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/TX_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package TX_coverage_pkg
+-- Importing package TX_seqitem_pkg
+-- Importing package TX_scoreboard_pkg
+-- Importing package TX_agent_pkg
+-- Importing package TX_driver_pkg
+-- Importing package TX_monitor_pkg
+-- Importing package TX_sequencer_pkg
+-- Importing package TX_config_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:43 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:38 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv 
+-- Compiling package wrapper_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:38 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/RX_coverage.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:41 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv 
+-- Compiling package baudrate_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:41 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package baudrate_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_driver_pkg
+-- Importing package baudrate_seqitem_pkg
+-- Importing package baudrate_monitor_pkg
+-- Importing package baudrate_sequencer_pkg
+-- Importing package baudrate_config_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package wrapper_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package wrapper_seqitem_pkg
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/wrapper_monitor.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv}} {1 {vlog -work work -vopt -sv {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 16:09:27 on Dec 25,2026
+vlog -reportprogress 300 -work work -vopt -sv D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv 
+-- Compiling package baudrate_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/wrapper/baudrate_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package baudrate_seqitem_pkg
+
+Top level modules:
+	--none--
+End time: 16:09:27 on Dec 25,2026, Elapsed time: 0:00:00
+
+} {} {}}

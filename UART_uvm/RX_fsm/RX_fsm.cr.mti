@@ -1,0 +1,152 @@
+{D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_top.sv} {0 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_top.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module RX_top
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_top.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_test_pkg
+-- Importing package RX_sequence_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_env_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_monitor.sv(42): Could not find field/method name (exp_data) in 'mon_seqitem' of 'mon_seqitem.exp_data'.
+-- Importing package RX_scoreboard_pkg
+** Error (suppressible): (vlog-13276) RX_scoreboard.sv(61): Could not find field/method name (exp_data) in 'act' of 'act.exp_data'.
+** Error (suppressible): (vlog-13276) RX_scoreboard.sv(63): Could not find field/method name (exp_data) in 'act' of 'act.exp_data'.
+-- Importing package RX_coverage_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_driver.sv} {0 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_driver.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_driver_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_driver.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_driver.sv(56): Could not find field/method name (s_tick) in 'drv_seqitem' of 'drv_seqitem.s_tick'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_driver.sv(57): Could not find field/method name (rx) in 'drv_seqitem' of 'drv_seqitem.rx'.
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface RX_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequence.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequence.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequence.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_fsm.v} {1 {vlog -work work -vopt -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_fsm.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module RX_fsm
+
+Top level modules:
+	RX_fsm
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequencer.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequencer.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_sequencer.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_scoreboard.sv} {0 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_scoreboard.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_scoreboard.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_seqitem_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_scoreboard.sv(74): Could not find field/method name (rx) in 'sent_item' of 'sent_item.rx'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_scoreboard.sv(80): Could not find field/method name (s_tick) in 'sent_item' of 'sent_item.s_tick'.
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_config.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_config.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_config.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_agent.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_agent.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_agent.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_test.sv} {0 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_test_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_test.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_sequence_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_env_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_monitor.sv(42): Could not find field/method name (exp_data) in 'mon_seqitem' of 'mon_seqitem.exp_data'.
+-- Importing package RX_scoreboard_pkg
+** Error (suppressible): (vlog-13276) RX_scoreboard.sv(61): Could not find field/method name (exp_data) in 'act' of 'act.exp_data'.
+** Error (suppressible): (vlog-13276) RX_scoreboard.sv(63): Could not find field/method name (exp_data) in 'act' of 'act.exp_data'.
+-- Importing package RX_coverage_pkg
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+** Error (suppressible): (vlog-13276) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_coverage.sv(16): Could not find field/method name (exp_data) in 'cov_seqitem' of 'this.#parent#.cov_seqitem.exp_data'.
+
+} {} {}} {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_env.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_env.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package RX_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/Career tracks/Digial_IC/08-Design-Verification/01-UART_Module/UART_uvm/RX_fsm/RX_env.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package RX_agent_pkg
+-- Importing package RX_config_pkg
+-- Importing package RX_sequencer_pkg
+-- Importing package RX_seqitem_pkg
+-- Importing package RX_driver_pkg
+-- Importing package RX_monitor_pkg
+-- Importing package RX_scoreboard_pkg
+-- Importing package RX_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}}

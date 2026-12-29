@@ -46,9 +46,9 @@ module Baudrate(
         else begin
             if(en) begin
                 if( counter_tx ==  DIVISOR_tx -1)
-                counter_tx <= 1'b0;
-            else
-                counter_tx <= counter_tx + 1;
+                    counter_tx <= 1'b0;
+                else
+                    counter_tx <= counter_tx + 1;
             end
         end                  
     end
@@ -62,9 +62,9 @@ module Baudrate(
         else begin
             if(en) begin
                 if( counter_rx ==  DIVISOR_rx -1)
-                counter_rx <= 1'b0;
-            else
-                counter_rx <= counter_rx + 1;
+                    counter_rx <= 1'b0;
+                else
+                    counter_rx <= counter_rx + 1;
             end
         end                  
     end

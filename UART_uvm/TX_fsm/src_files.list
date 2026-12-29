@@ -1,0 +1,14 @@
+TX_seqitem.sv
+TX_sequence.sv
+TX_config.sv
+TX_if.sv
+TX_driver.sv
+TX_monitor.sv
+TX_coverage.sv
+TX_scoreboard.sv
+TX_sequencer.sv
+TX_agent.sv
+TX_env.sv
+TX_test.sv
+TX_fsm.v
+TX_top.sv
